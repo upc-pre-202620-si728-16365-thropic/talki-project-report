@@ -5644,13 +5644,13 @@ Pendiente: tabla de commits por repositorio (Repository, Branch, Commit Id, Comm
 
 #### 7.2.2.4. Testing Suite Evidence for Sprint Review
 
-**SB2-04 (29/11/2026, en revisión).** PR: [talki-analysis-services#8](https://github.com/upc-pre-202620-si728-16365-thropic/talki-analysis-services/pull/8), [talki-engagement-services#5](https://github.com/upc-pre-202620-si728-16365-thropic/talki-engagement-services/pull/5) y [talki-frontend#3](https://github.com/upc-pre-202620-si728-16365-thropic/talki-frontend/pull/3). Se ejecutó `mvn -B verify` con JDK 17.0.19 y RabbitMQ real en contenedor, antes y después del cambio. Las suites base pasaban completas; con el cambio siguen pasando y suman 10 pruebas nuevas.
+**SB2-04 (29/11/2026, en revisión).** PR: [talki-analysis-services#8](https://github.com/upc-pre-202620-si728-16365-thropic/talki-analysis-services/pull/8), [talki-engagement-services#5](https://github.com/upc-pre-202620-si728-16365-thropic/talki-engagement-services/pull/5) y [talki-frontend#3](https://github.com/upc-pre-202620-si728-16365-thropic/talki-frontend/pull/3). Se ejecutó `mvn -B verify` con JDK 17.0.19 y RabbitMQ real en contenedor, antes y después del cambio. Las suites base pasaban completas; con el cambio siguen pasando y suman 13 pruebas nuevas.
 
 | Servicio | Antes: unitarias / integración y BDD | Después: unitarias / integración y BDD | Pruebas nuevas o cambiadas |
 | --- | ---: | ---: | --- |
-| scoring-service | 33 / 22 | 33 / 25 | `ReportQueryIT`: sin token 401, token vencido o firmado con otra clave 401, un `userId` en la query no cambia el propietario (404). Escenario BDD "La consulta sin sesión iniciada se rechaza". `OpenApiDocumentationIT`: documenta 401 y `bearerAuth`, sin parámetro `userId`. |
-| progress-service | 12 / 7 | 12 / 9 | `ProgressIdempotencyIT`: un `userId` enviado por el cliente se ignora; sin token válido responde 401. `OpenApiDocumentationIT`: 401 en lugar de 400. |
-| gamification-service | 13 / 0 | 18 / 0 | `GamificationControllerSecurityTest`: `/streaks/me` usa el usuario del token, la racha de otro estudiante responde 403, sin token o con token inválido responde 401. |
+| scoring-service | 33 / 22 | 33 / 26 | `ReportQueryIT`: sin token 401, ruta codificada (`/v1/%72eports/...`) 401, salud pública 200, token vencido o firmado con otra clave 401, un `userId` en la query no cambia el propietario (404). Escenario BDD "La consulta sin sesión iniciada se rechaza". `OpenApiDocumentationIT`: documenta 401 y `bearerAuth`, sin parámetro `userId`. |
+| progress-service | 12 / 7 | 12 / 10 | `ProgressIdempotencyIT`: un `userId` enviado por el cliente se ignora; sin token válido responde 401; ruta codificada 401 y `/actuator/health` público. `OpenApiDocumentationIT`: 401 en lugar de 400. |
+| gamification-service | 13 / 0 | 19 / 0 | `GamificationControllerSecurityTest`: `/streaks/me` usa el usuario del token, la racha de otro estudiante responde 403, sin token o con token inválido responde 401, y una ruta codificada (`/v1/gamification/streaks/%6De`) también responde 401. |
 
 Escenario agregado a `scoring-service/src/test/resources/features/feedback_report.feature`:
 
@@ -5663,6 +5663,8 @@ Escenario agregado a `scoring-service/src/test/resources/features/feedback_repor
     Entonces recibe la respuesta 401
     Y el reporte no incluye puntuación
 ```
+
+**Revisión de Codex.** En talki-engagement-services#5 encontró que una ruta codificada como `/v1/%67amification/leaderboard` se saltaba el filtro: la URI cruda conserva la codificación y Spring MVC enruta con la ruta decodificada. Los tres filtros pasaron a exigir token en todo salvo actuator, Swagger y la documentación OpenAPI. La prueba nueva falla con el filtro anterior (respondía 200) y pasa con el corregido.
 
 En el cliente, `tsc --noEmit` pasa. `pnpm lint` reporta los mismos 5 problemas que ya tenía `main` (reglas de React sobre `setState` en efectos); ninguno es nuevo.
 
