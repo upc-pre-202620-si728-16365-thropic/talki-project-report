@@ -129,6 +129,7 @@
 | 1.62 | 14/11/2026 | Oroncoy Almeyda, Alejandro Daniel | Enlace al video de exposición del TB2 en Microsoft Stream en el anexo Videos de Exposiciones. |
 | 1.63 | 29/11/2026 | Oroncoy Almeyda, Alejandro Daniel | Inicio del TF: plan de la entrega final contra el enunciado y lo indicado en clase (docs/tf), estructura de 7.2.2 Sprint 2 con planning y backlog propuestos, y borrador del párrafo sobre automatización con n8n pedido por la coordinación del curso. |
 | 1.64 | 29/11/2026 | Oroncoy Almeyda, Alejandro Daniel | SB2-04 en 7.2.2.2, 7.2.2.4 y 7.2.2.6: reportes, progreso y rachas toman al estudiante del JWT; resultados de las suites antes y después, escenario BDD nuevo y endpoints documentados con `bearerAuth`. PR abiertos en análisis (#8), engagement (#5) y frontend (#3); despliegue pendiente. |
+| 1.65 | 29/11/2026 | Oroncoy Almeyda, Alejandro Daniel | SB2-04 desplegado en Railway: `JWT_SECRET` por referencia en scoring, progress y gamification, despliegue desde `main` y verificación de 401 y OpenAPI en el ambiente (7.2.2.7). SB2-04-A en Done; SB2-04-B espera la publicación del cliente en Vercel. |
 
 # Project Report Collaboration Insights
 
@@ -5626,7 +5627,7 @@ El objetivo del sprint es dejar la versión final desplegada y validada. El tabl
 | US01 | Visualizar beneficios | SB2-02-A | i18n de la landing | Textos en en_US (por defecto) y es_419, selector de idioma y `lang` correcto. | 4 | Rivera Sosa, Eduardo Gael | To-do |
 | US09 | Crear una sesión | SB2-02-B | i18n y ARIA de la aplicación web | Textos en en_US y es_419; etiquetas ARIA en controles de práctica, formularios y estados. | 4 | Chi Cruzatt, Kevin Jorge | To-do |
 | TS01 | API de sesiones | SB2-03-A | Mensajes de los servicios según `Accept-Language` | Errores y mensajes en inglés por defecto y en es_419 cuando se solicite. | 5 | Chi Cruzatt, Kevin Jorge | To-do |
-| US20 | Consultar historial | SB2-04-A | Identidad desde el token en reportes y progreso | Los servicios toman el usuario del JWT y dejan de aceptar un `userId` enviado por el cliente. | 3 | Oroncoy Almeyda, Alejandro Daniel | To-Review |
+| US20 | Consultar historial | SB2-04-A | Identidad desde el token en reportes y progreso | Los servicios toman el usuario del JWT y dejan de aceptar un `userId` enviado por el cliente. | 3 | Oroncoy Almeyda, Alejandro Daniel | Done |
 | US21 | Ver progreso | SB2-04-B | Adaptar el cliente | El cliente deja de enviar `userId` en las consultas de reporte y progreso. | 2 | Oroncoy Almeyda, Alejandro Daniel | To-Review |
 | US35 | Mantener rachas y logros | SB2-05-A | Corregir el cálculo de la racha | La racha aumenta una vez por día con sesión válida. | 3 | Lang Nassi, Werner Khalil | To-do |
 | US35 | Mantener rachas y logros | SB2-05-B | Probar idempotencia de la racha | Un evento repetido no incrementa la racha otra vez. | 2 | Lang Nassi, Werner Khalil | To-do |
@@ -5692,7 +5693,25 @@ Ejemplo de respuesta 401, igual en los tres servicios:
 
 #### 7.2.2.7. Software Deployment Evidence for Sprint Review
 
-Pendiente: pasos y capturas del despliegue final en Railway y Vercel.
+**SB2-04 en Railway (29/11/2026).** Tras fusionar [talki-analysis-services#8](https://github.com/upc-pre-202620-si728-16365-thropic/talki-analysis-services/pull/8) y [talki-engagement-services#5](https://github.com/upc-pre-202620-si728-16365-thropic/talki-engagement-services/pull/5), se hicieron estos pasos:
+
+1. Se agregó `JWT_SECRET` a scoring-service, progress-service y gamification-service como referencia a la variable de identity-service (`${{identity-service.JWT_SECRET}}`), sin copiar el valor. Los cinco servicios que validan tokens comparten el mismo secreto.
+2. Se desplegó con `scripts/talki-cloud.sh up`: scoring-service desde `main` (`b1b7c80`), progress-service y gamification-service desde `main` (`0ce4bad`), e identity-service desde `develop` (`86971fd`) para la verificación.
+3. Los cuatro respondieron `{"status":"UP"}` en `/actuator/health`.
+
+Verificación contra el ambiente desplegado, sin token:
+
+| Petición | Respuesta |
+| --- | --- |
+| `GET /v1/scores/health` | 200, sigue pública. |
+| `GET /v1/reports/{sessionId}` y con `?userId=42` | 401 `UNAUTHENTICATED`. |
+| `GET /v1/%72eports/{sessionId}` (ruta codificada) | 401. |
+| `GET /v1/reports/{sessionId}` con un token de firma falsa | 401. |
+| `GET /v1/progress/dashboard?userId=42` y `/v1/%70rogress/dashboard` | 401. |
+| `GET /v1/gamification/streaks/me`, `/streaks/%6De` y `/v1/%67amification/leaderboard` | 401. |
+| `/v3/api-docs` de los tres servicios | Esquema `bearerAuth`; `/v1/reports/{sessionId}` solo tiene el parámetro `sessionId` y documenta 200, 202, 401 y 404; `/v1/progress/dashboard` no tiene parámetros y documenta 200 y 401. |
+
+El recorrido con una cuenta real queda cubierto por las pruebas de 7.2.2.4; en el ambiente se comprobará desde el cliente al publicar el frontend. **Pendiente:** publicar [talki-frontend#3](https://github.com/upc-pre-202620-si728-16365-thropic/talki-frontend/pull/3) en Vercel (fusionado en `main`; la CLI de Vercel necesita volver a iniciar sesión). El backend nuevo es compatible con el cliente publicado: `/streaks/{userId}` devuelve la racha propia y el `userId` de progreso se ignora.
 
 #### 7.2.2.8. Team Collaboration Insights during Sprint
 
