@@ -50,7 +50,7 @@
 
 <div style="page-break-after: always;"></div>
 
-**Cierre TB2 — 14/11/2026.** Producto desplegado: [talki-tb2.vercel.app](https://talki-tb2.vercel.app) (servicios en Railway; ver [7.2.1.7](#7217-software-deployment-evidence-for-sprint-review)). **Avance TB2 — 30/10/2026.** [Planning y Backlog definidos](docs/tb2/sprint-1-plan.md) · [Pendientes del informe](docs/tb2/pendientes-informe.md) · [Checklist detallado y fuentes](docs/tb2/checklist.md) · [Material de apoyo y presentación](deliverables/tb2/README.md). La documentación se amplió hasta 7.4; el checklist identifica las evidencias que todavía faltan para cerrar la entrega.
+**Entrega final (TF), en curso desde el 29/11/2026.** [Plan, pendientes y responsables propuestos](docs/tf/plan-entrega-final.md). **Cierre TB2 — 14/11/2026.** Producto desplegado: [talki-tb2.vercel.app](https://talki-tb2.vercel.app) (servicios en Railway; ver [7.2.1.7](#7217-software-deployment-evidence-for-sprint-review)). **Avance TB2 — 30/10/2026.** [Planning y Backlog definidos](docs/tb2/sprint-1-plan.md) · [Pendientes del informe](docs/tb2/pendientes-informe.md) · [Checklist detallado y fuentes](docs/tb2/checklist.md) · [Material de apoyo y presentación](deliverables/tb2/README.md). La documentación se amplió hasta 7.4; el checklist identifica las evidencias que todavía faltan para cerrar la entrega.
 
 # Registro de Versiones del Informe
 
@@ -127,6 +127,8 @@
 | 1.60 | 14/11/2026 | Oroncoy Almeyda, Alejandro Daniel | Video de navegación del producto (7.2.1.5) publicado en YouTube y Microsoft Stream: recorrido real en el ambiente desplegado, intervalos, condiciones de la grabación y fotograma. |
 | 1.61 | 14/11/2026 | Oroncoy Almeyda, Alejandro Daniel | Entrevistas de validación (7.3 y SB1-08-A) movidas al Sprint 2. |
 | 1.62 | 14/11/2026 | Oroncoy Almeyda, Alejandro Daniel | Enlace al video de exposición del TB2 en Microsoft Stream en el anexo Videos de Exposiciones. |
+| 1.63 | 29/11/2026 | Oroncoy Almeyda, Alejandro Daniel | Inicio del TF: plan de la entrega final contra el enunciado y lo indicado en clase (docs/tf), estructura de 7.2.2 Sprint 2 con planning y backlog propuestos, y borrador del párrafo sobre automatización con n8n pedido por la coordinación del curso. |
+| 1.64 | 29/11/2026 | Oroncoy Almeyda, Alejandro Daniel | SB2-04 en 7.2.2.2, 7.2.2.4 y 7.2.2.6: reportes, progreso y rachas toman al estudiante del JWT; resultados de las suites antes y después, escenario BDD nuevo y endpoints documentados con `bearerAuth`. Pendiente de PR y despliegue. |
 
 # Project Report Collaboration Insights
 
@@ -359,6 +361,15 @@ La actualización del 30/10/2026 documenta SCM, código de origen, contratos, pr
       - [7.2.1.6. Services Documentation Evidence for Sprint Review](#7216-services-documentation-evidence-for-sprint-review)
       - [7.2.1.7. Software Deployment Evidence for Sprint Review](#7217-software-deployment-evidence-for-sprint-review)
       - [7.2.1.8. Team Collaboration Insights during Sprint](#7218-team-collaboration-insights-during-sprint)
+    - [7.2.2. Sprint 2](#722-sprint-2)
+      - [7.2.2.1. Sprint Planning 2](#7221-sprint-planning-2)
+      - [7.2.2.2. Sprint Backlog 2](#7222-sprint-backlog-2)
+      - [7.2.2.3. Development Evidence for Sprint Review](#7223-development-evidence-for-sprint-review)
+      - [7.2.2.4. Testing Suite Evidence for Sprint Review](#7224-testing-suite-evidence-for-sprint-review)
+      - [7.2.2.5. Execution Evidence for Sprint Review](#7225-execution-evidence-for-sprint-review)
+      - [7.2.2.6. Services Documentation Evidence for Sprint Review](#7226-services-documentation-evidence-for-sprint-review)
+      - [7.2.2.7. Software Deployment Evidence for Sprint Review](#7227-software-deployment-evidence-for-sprint-review)
+      - [7.2.2.8. Team Collaboration Insights during Sprint](#7228-team-collaboration-insights-during-sprint)
   - [7.3. Validation Interviews](#73-validation-interviews)
     - [7.3.1. Diseño de entrevistas](#731-diseño-de-entrevistas)
     - [7.3.2. Registro de entrevistas](#732-registro-de-entrevistas)
@@ -5583,6 +5594,108 @@ El historial de TB1 y TP permanece en Project Report Collaboration Insights. Dur
 
 Las capturas de talki-session-services, talki-engagement-services, talki-project-report, talki-frontend y talki-user-services (PR) están en [`assets/evidence/tb2/collaboration/`](assets/evidence/tb2/collaboration/).
 
+### 7.2.2. Sprint 2
+
+El Sprint 2 cierra la versión final de Talki para el TF. Parte de lo que quedó abierto en el Sprint 1 (7.2.1.2) y de los requisitos transversales del enunciado que el producto todavía no cumple: términos y condiciones en el footer, internacionalización con inglés por defecto y es_419, y accesibilidad con atributos ARIA. También incluye las entrevistas de validación movidas desde el Sprint 1. **Estado al 29/11/2026: propuesta para el planning; ninguna tarea iniciada.** El detalle de fuentes y responsables está en [docs/tf/plan-entrega-final.md](docs/tf/plan-entrega-final.md).
+
+#### 7.2.2.1. Sprint Planning 2
+
+| Sprint # | Sprint 2 |
+| --- | --- |
+| **Sprint Planning Background** | |
+| Date | Por confirmar (propuesta: lunes 30/11/2026). |
+| Time | Por confirmar (propuesta: después de la clase de las 16:00). |
+| Location | Por confirmar (propuesta: Google Meet). |
+| Prepared By | Oroncoy Almeyda, Alejandro Daniel |
+| Attendees (to planning meeting) | Por registrar con la asistencia real. |
+| Sprint 1 Review Summary | Primera versión desplegada: ocho servicios en Railway con PostgreSQL y RabbitMQ, y el cliente en Vercel. Se verificó el recorrido completo (registro, consentimiento, práctica, cierre, análisis, reporte y progreso), la autorización por propietario y la persistencia tras volver a desplegar. Las suites de sesiones, identidad y notificaciones suman 217 pruebas sin fallos, y análisis y progreso tienen aceptación BDD con RabbitMQ real. Gemini Live respondió en audio desde el ambiente publicado. De 24 tareas: 14 hechas, 1 parcial (racha de gamificación en 0), 7 sin commit verificable (SB1-01-B, SB1-01-C, SB1-02-C, SB1-03-D, SB1-06-A, SB1-06-B, SB1-06-C) y 2 por hacer (entrevistas de validación y heurísticas). |
+| Sprint 1 Retrospective Summary | Por completar con las opiniones de los integrantes en el planning. |
+| **Sprint Goal & User Stories** | |
+| Sprint 2 Goal | Propuesta: cerrar la versión final de Talki cumpliendo términos, i18n y accesibilidad, corregir los pendientes del Sprint 1 y validar el producto desplegado con ambos segmentos. Métrica: 8 PBIs en Done con evidencia y al menos 3 entrevistas de validación por segmento registradas. |
+| Sprint 2 Velocity | Propuesta: 26 SP (46 h) en la ventana del 30/11 al 03/12. Confirmar con la capacidad real de cada integrante. |
+| Sum of Story Points | 26 SP propuestos. |
+
+#### 7.2.2.2. Sprint Backlog 2
+
+El objetivo del sprint es dejar la versión final desplegada y validada. El tablero se lleva en GitHub Projects, como en el Sprint 1; la captura y el URL público se agregan al iniciar el sprint. Los responsables son una propuesta hasta el planning.
+
+| User Story Id | User Story Title | Work-Item Id | Work-Item Title | Description | Estimation (Hours) | Assigned To | Status |
+| --- | --- | --- | --- | --- | ---: | --- | --- |
+| US01 | Visualizar beneficios | SB2-01-A | Redactar términos y condiciones | Términos de servicio y tratamiento de datos de voz, con los principios del código de ética ACM/IEEE y del CIP. | 2 | Rivera Sosa, Eduardo Gael | To-do |
+| US01 | Visualizar beneficios | SB2-01-B | Enlazar términos en los footers | Enlace visible en el footer de la landing y de la aplicación web. | 2 | Rivera Sosa, Eduardo Gael | To-do |
+| US01 | Visualizar beneficios | SB2-02-A | i18n de la landing | Textos en en_US (por defecto) y es_419, selector de idioma y `lang` correcto. | 4 | Rivera Sosa, Eduardo Gael | To-do |
+| US09 | Crear una sesión | SB2-02-B | i18n y ARIA de la aplicación web | Textos en en_US y es_419; etiquetas ARIA en controles de práctica, formularios y estados. | 4 | Chi Cruzatt, Kevin Jorge | To-do |
+| TS01 | API de sesiones | SB2-03-A | Mensajes de los servicios según `Accept-Language` | Errores y mensajes en inglés por defecto y en es_419 cuando se solicite. | 5 | Chi Cruzatt, Kevin Jorge | To-do |
+| US20 | Consultar historial | SB2-04-A | Identidad desde el token en reportes y progreso | Los servicios toman el usuario del JWT y dejan de aceptar un `userId` enviado por el cliente. | 3 | Oroncoy Almeyda, Alejandro Daniel | To-Review |
+| US21 | Ver progreso | SB2-04-B | Adaptar el cliente | El cliente deja de enviar `userId` en las consultas de reporte y progreso. | 2 | Oroncoy Almeyda, Alejandro Daniel | To-Review |
+| US35 | Mantener rachas y logros | SB2-05-A | Corregir el cálculo de la racha | La racha aumenta una vez por día con sesión válida. | 3 | Lang Nassi, Werner Khalil | To-do |
+| US35 | Mantener rachas y logros | SB2-05-B | Probar idempotencia de la racha | Un evento repetido no incrementa la racha otra vez. | 2 | Lang Nassi, Werner Khalil | To-do |
+| TS05 | API de progreso | SB2-06-A | Pruebas de los cambios del sprint | Unitarias y BDD para SB2-03, SB2-04 y SB2-05. | 3 | Tumi Oliden, Manuel Ignacio | To-do |
+| TS05 | API de progreso | SB2-06-B | Actualizar OpenAPI | Documentación y capturas de los endpoints modificados. | 2 | Tumi Oliden, Manuel Ignacio | To-do |
+| TS01 | API de sesiones | SB2-07-A | Desplegar la versión final | Servicios y cliente publicados desde las ramas integradas. | 2 | Chi Cruzatt, Kevin Jorge | To-do |
+| TS01 | API de sesiones | SB2-07-B | Verificar el ambiente final | Recorrido completo, idiomas, términos y capturas. | 2 | Oroncoy Almeyda, Alejandro Daniel | To-do |
+| US09 | Crear una sesión | SB2-08-A | Validación con el segmento 1 | Al menos 3 entrevistas grabadas con estudiantes de ciclos 1 a 5 sobre el producto desplegado. | 4 | Rivera Sosa, Eduardo Gael | To-do |
+| US15 | Recibir feedback general | SB2-08-B | Validación con el segmento 2 | Al menos 3 entrevistas grabadas con estudiantes de ciclos 6 a 10 sobre el producto desplegado. | 4 | Lang Nassi, Werner Khalil | To-do |
+| US15 | Recibir feedback general | SB2-08-C | Evaluación heurística | Formato del Anexo D con usabilidad, arquitectura de información y diseño inclusivo. | 2 | Tumi Oliden, Manuel Ignacio | To-do |
+
+#### 7.2.2.3. Development Evidence for Sprint Review
+
+Pendiente: tabla de commits por repositorio (Repository, Branch, Commit Id, Commit Message, Commit Message Body, Committed on) al cerrar las tareas.
+
+#### 7.2.2.4. Testing Suite Evidence for Sprint Review
+
+**SB2-04 (29/11/2026, pendiente de PR).** Se ejecutó `mvn -B verify` con JDK 17.0.19 y RabbitMQ real en contenedor, antes y después del cambio. Las suites base pasaban completas; con el cambio siguen pasando y suman 10 pruebas nuevas.
+
+| Servicio | Antes: unitarias / integración y BDD | Después: unitarias / integración y BDD | Pruebas nuevas o cambiadas |
+| --- | ---: | ---: | --- |
+| scoring-service | 33 / 22 | 33 / 25 | `ReportQueryIT`: sin token 401, token vencido o firmado con otra clave 401, un `userId` en la query no cambia el propietario (404). Escenario BDD "La consulta sin sesión iniciada se rechaza". `OpenApiDocumentationIT`: documenta 401 y `bearerAuth`, sin parámetro `userId`. |
+| progress-service | 12 / 7 | 12 / 9 | `ProgressIdempotencyIT`: un `userId` enviado por el cliente se ignora; sin token válido responde 401. `OpenApiDocumentationIT`: 401 en lugar de 400. |
+| gamification-service | 13 / 0 | 18 / 0 | `GamificationControllerSecurityTest`: `/streaks/me` usa el usuario del token, la racha de otro estudiante responde 403, sin token o con token inválido responde 401. |
+
+Escenario agregado a `scoring-service/src/test/resources/features/feedback_report.feature`:
+
+```gherkin
+  # SB2-04, US20, TS04
+  Escenario: La consulta sin sesión iniciada se rechaza
+    Dado que "ana" cerró una práctica
+    Y el análisis de esa práctica encontró 3 muletillas en 14 palabras
+    Cuando alguien consulta el reporte de esa práctica sin token
+    Entonces recibe la respuesta 401
+    Y el reporte no incluye puntuación
+```
+
+En el cliente, `tsc --noEmit` pasa. `pnpm lint` reporta los mismos 5 problemas que ya tenía `main` (reglas de React sobre `setState` en efectos); ninguno es nuevo.
+
+#### 7.2.2.5. Execution Evidence for Sprint Review
+
+Pendiente: resumen de lo alcanzado, capturas de las vistas nuevas (términos, idiomas, racha) y video de navegación del sprint.
+
+#### 7.2.2.6. Services Documentation Evidence for Sprint Review
+
+**SB2-04.** Los tres servicios publican el esquema `bearerAuth` (HTTP bearer, JWT) en OpenAPI, de modo que Swagger UI permite pegar el token con "Authorize". El enlace al Swagger desplegado se agrega con el despliegue final (SB2-07).
+
+| Endpoint | Verbo | Cambio | Respuestas |
+| --- | --- | --- | --- |
+| `/v1/reports/{sessionId}` | GET | El propietario se toma del claim `userId` del JWT. Se retira el parámetro `userId`. | 200 reporte, 202 en proceso o fallido, 401 sin token válido, 404 no existe o es de otro estudiante. |
+| `/v1/progress/dashboard` | GET | Devuelve el progreso del estudiante del JWT. Un `userId` en la query se ignora. | 200 resumen, 401 sin token válido. |
+| `/v1/gamification/streaks/me` | GET | Nuevo. Racha del estudiante del JWT. | 200 racha, 401 sin token válido. |
+| `/v1/gamification/streaks/{userId}` | GET | Se conserva por compatibilidad, pero solo responde la racha propia. | 200 racha propia, 403 racha de otro estudiante, 401 sin token válido. |
+| `/v1/gamification/leaderboard` | GET | Ahora exige token, como el resto de la API de gamificación. | 200 ranking, 401 sin token válido. |
+
+Ejemplo de respuesta 401, igual en los tres servicios:
+
+```json
+{ "code": "UNAUTHENTICATED", "message": "Se requiere un token válido", "timestamp": "2026-11-30T02:37:20Z" }
+```
+
+#### 7.2.2.7. Software Deployment Evidence for Sprint Review
+
+Pendiente: pasos y capturas del despliegue final en Railway y Vercel.
+
+#### 7.2.2.8. Team Collaboration Insights during Sprint
+
+Pendiente: analíticos de colaboración y commits de cada integrante en el Sprint 2. Todos deben tener participación en la implementación.
+
 ## 7.3. Validation Interviews
 
 **Las entrevistas de validación se movieron al Sprint 2.**
@@ -5705,6 +5818,10 @@ El problema de Talki es que los estudiantes no tienen con quién practicar sus e
 - **Seguridad y privacidad basadas en tokens.** El JWT validado en cada servicio, el consentimiento de voz versionado y la autorización por propietario protegen grabaciones y resultados, que son datos personales sensibles. Sin esa confianza, los estudiantes no usarían una herramienta que escucha su voz.
 
 **Metaverso (semanas 11 y 12).** Evaluamos el metaverso como extensión de Talki. Según el material del curso, una aplicación de metaverso se arma con tecnologías 3D para la web (WebXR, que permite entrar con o sin visor desde el navegador, y frameworks como Three.js o Babylon.js), plataformas para construir y alojar mundos, y estándares para que avatares y objetos pasen de un mundo a otro (Universidad Peruana de Ciencias Aplicadas, 2026a, 2026b). Para Talki, el aporte natural sería ensayar en un auditorio o una sala de entrevistas virtual, con público simulado por avatares y la misma evaluación de voz. No lo incorporamos al Sprint 1 por tres razones que el mismo material señala: el costo del hardware todavía frena la adopción, varias plataformas se redujeron o cerraron desde 2021 y conviene evaluar la confiabilidad del proveedor, no solo la tecnología. Una escena WebXR en el navegador, sin visor obligatorio, es la opción de menor riesgo para un piloto posterior.
+
+### Automatización de procesos con n8n (propuesta, sin implementar)
+
+Si tuviéramos que usar n8n, lo aplicaríamos a dos procesos de soporte que hoy dependen de revisión manual y afectan metas del Impact Mapping (3.4). El primero es sostener la práctica (BG-01: que al menos el 40 % de usuarios activos complete tres sesiones por semana): un flujo programado se ejecutaría cada noche, consultaría la API de progreso por los estudiantes que aceptaron ser contactados en sus preferencias de contacto (N01) y detectaría a quienes llevan tres días sin una sesión válida; a cada uno le enviaría un recordatorio por correo con la recomendación pendiente de su último reporte, por ejemplo reducir muletillas. El segundo es la confianza en los datos (BG-05: que el 100 % de solicitudes de eliminación aceptadas bloquee la consulta y la exportación de la sesión): un flujo activado por webhook seguiría cada solicitud, comprobaría que todos los servicios confirmen el bloqueo y el borrado dentro del plazo, y avisaría al equipo si alguno no responde. Elegiríamos n8n porque estos procesos cambian con frecuencia y no son parte del núcleo del dominio, así que se ajustarían en su editor visual sin volver a desplegar los microservicios; además, n8n puede alojarse en nuestra propia infraestructura para que los datos personales no salgan de ella. Las reglas de negocio, como cuándo una sesión es válida o cómo se calcula la racha, seguirían en los bounded contexts; n8n solo orquestaría las llamadas.
 
 ## Recomendaciones
 
