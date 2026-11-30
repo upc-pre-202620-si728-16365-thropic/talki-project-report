@@ -128,7 +128,7 @@
 | 1.61 | 14/11/2026 | Oroncoy Almeyda, Alejandro Daniel | Entrevistas de validación (7.3 y SB1-08-A) movidas al Sprint 2. |
 | 1.62 | 14/11/2026 | Oroncoy Almeyda, Alejandro Daniel | Enlace al video de exposición del TB2 en Microsoft Stream en el anexo Videos de Exposiciones. |
 | 1.63 | 29/11/2026 | Oroncoy Almeyda, Alejandro Daniel | Inicio del TF: plan de la entrega final contra el enunciado y lo indicado en clase (docs/tf), estructura de 7.2.2 Sprint 2 con planning y backlog propuestos, y borrador del párrafo sobre automatización con n8n pedido por la coordinación del curso. |
-| 1.64 | 29/11/2026 | Oroncoy Almeyda, Alejandro Daniel | SB2-04 en 7.2.2.2, 7.2.2.4 y 7.2.2.6: reportes, progreso y rachas toman al estudiante del JWT; resultados de las suites antes y después, escenario BDD nuevo y endpoints documentados con `bearerAuth`. Pendiente de PR y despliegue. |
+| 1.64 | 29/11/2026 | Oroncoy Almeyda, Alejandro Daniel | SB2-04 en 7.2.2.2, 7.2.2.4 y 7.2.2.6: reportes, progreso y rachas toman al estudiante del JWT; resultados de las suites antes y después, escenario BDD nuevo y endpoints documentados con `bearerAuth`. PR abiertos en análisis (#8), engagement (#5) y frontend (#3); despliegue pendiente. |
 
 # Project Report Collaboration Insights
 
@@ -5644,7 +5644,7 @@ Pendiente: tabla de commits por repositorio (Repository, Branch, Commit Id, Comm
 
 #### 7.2.2.4. Testing Suite Evidence for Sprint Review
 
-**SB2-04 (29/11/2026, pendiente de PR).** Se ejecutó `mvn -B verify` con JDK 17.0.19 y RabbitMQ real en contenedor, antes y después del cambio. Las suites base pasaban completas; con el cambio siguen pasando y suman 10 pruebas nuevas.
+**SB2-04 (29/11/2026, en revisión).** PR: [talki-analysis-services#8](https://github.com/upc-pre-202620-si728-16365-thropic/talki-analysis-services/pull/8), [talki-engagement-services#5](https://github.com/upc-pre-202620-si728-16365-thropic/talki-engagement-services/pull/5) y [talki-frontend#3](https://github.com/upc-pre-202620-si728-16365-thropic/talki-frontend/pull/3). Se ejecutó `mvn -B verify` con JDK 17.0.19 y RabbitMQ real en contenedor, antes y después del cambio. Las suites base pasaban completas; con el cambio siguen pasando y suman 10 pruebas nuevas.
 
 | Servicio | Antes: unitarias / integración y BDD | Después: unitarias / integración y BDD | Pruebas nuevas o cambiadas |
 | --- | ---: | ---: | --- |
