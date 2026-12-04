@@ -135,6 +135,7 @@
 | 1.68 | 04/12/2026 | Oroncoy Almeyda, Alejandro Daniel | Versión final del TF: apartado obligatorio de 4.1.1 con el papel de la IA y la nube y el uso hipotético de n8n (lineamientos del 01/12/2026); Conclusiones y Recomendaciones contrastadas con Problem Statements, supuestos e hipótesis, con hoja de ruta; estado final del Sprint 2 y de las entrevistas de validación; carátula de diciembre. |
 | 1.69 | 04/12/2026 | Oroncoy Almeyda, Alejandro Daniel | Atención del feedback del TB2: registro de versiones con la versión 1.52 recuperada y los aportes de Rivera Sosa (1.53) y Lang Nassi (1.56) que constan en el historial de GitHub; retiro de notas de revisión y del enlace caído del cliente anterior; mock-ups web propios en 6.4.3 en lugar de capturas del cliente; 6.5 con captura, enlace publicado y video en Microsoft Stream por aplicación, y prototipo accesible desde el navegador. |
 | 1.70 | 04/12/2026 | Oroncoy Almeyda, Alejandro Daniel | Cierre del Sprint 2: commits de las correcciones de la validación en 7.2.2.3, pruebas y despliegue en Railway y Vercel (7.2.2.4 y 7.2.2.7), cambios visibles por hallazgo (7.2.2.5), commits por integrante (7.2.2.8), priorización actualizada en 7.3.3, planning sin campos por completar y Conclusiones con los resultados de las dos entrevistas. |
+| 1.71 | 04/12/2026 | Oroncoy Almeyda, Alejandro Daniel | Sprint 2 completo: las 16 tareas en Done con términos, inglés y es-419, ARIA, racha corregida e idempotente, y mensajes según `Accept-Language` (talki-frontend#5, talki-engagement-services#6, talki-analysis-services#9); pruebas, despliegue y verificación en 7.2.2.3 a 7.2.2.7; tablero de GitHub Projects actualizado. |
 
 # Project Report Collaboration Insights
 
@@ -5625,7 +5626,7 @@ Las capturas de talki-session-services, talki-engagement-services, talki-project
 
 ### 7.2.2. Sprint 2
 
-El Sprint 2 cierra la versión final de Talki para el TF. Parte de lo que quedó abierto en el Sprint 1 (7.2.1.2) y de los requisitos transversales del enunciado que el producto todavía no cumple: términos y condiciones en el footer, internacionalización con inglés por defecto y es_419, y accesibilidad con atributos ARIA. También incluye las entrevistas de validación movidas desde el Sprint 1. **Estado al cierre (04/12/2026):** SB2-04 terminado, fusionado y desplegado en Railway y Vercel (7.2.2.4 a 7.2.2.7). Las entrevistas de validación SB2-08-A y SB2-08-B se realizaron el 04/12/2026 (7.3), y los hallazgos que encontraron se corrigieron y publicaron el mismo día. Términos, i18n, ARIA, racha, OpenAPI y la evaluación heurística del Anexo D no se ejecutaron en el periodo y quedan en To-do, sin evidencia que reportar. El detalle de fuentes y responsables está en [docs/tf/plan-entrega-final.md](docs/tf/plan-entrega-final.md).
+El Sprint 2 cierra la versión final de Talki para el TF. Parte de lo que quedó abierto en el Sprint 1 (7.2.1.2) y de los requisitos transversales del enunciado que el producto todavía no cumple: términos y condiciones en el footer, internacionalización con inglés por defecto y es_419, y accesibilidad con atributos ARIA. También incluye las entrevistas de validación movidas desde el Sprint 1. **Estado al cierre (04/12/2026):** las 16 tareas del Sprint 2 están en Done, fusionadas y desplegadas en Railway y Vercel (7.2.2.3 a 7.2.2.7). Las entrevistas de validación SB2-08-A y SB2-08-B se realizaron el 04/12/2026 (7.3), y los hallazgos se corrigieron y publicaron el mismo día. El tablero del sprint está en [GitHub Projects](https://github.com/orgs/upc-pre-202620-si728-16365-thropic/projects/1). El detalle de fuentes y responsables está en [docs/tf/plan-entrega-final.md](docs/tf/plan-entrega-final.md).
 
 #### 7.2.2.1. Sprint Planning 2
 
@@ -5646,26 +5647,26 @@ El Sprint 2 cierra la versión final de Talki para el TF. Parte de lo que quedó
 
 #### 7.2.2.2. Sprint Backlog 2
 
-El objetivo del sprint es dejar la versión final desplegada y validada. El tablero se lleva en GitHub Projects, como en el Sprint 1; la captura y el URL público se agregan al iniciar el sprint. Los responsables son una propuesta hasta el planning.
+El objetivo del sprint es dejar la versión final desplegada y validada. El tablero se lleva en [GitHub Projects](https://github.com/orgs/upc-pre-202620-si728-16365-thropic/projects/1), como en el Sprint 1, con las 16 tareas en Done. Los responsables son una propuesta hasta el planning.
 
 | User Story Id | User Story Title | Work-Item Id | Work-Item Title | Description | Estimation (Hours) | Assigned To | Status |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| US01 | Visualizar beneficios | SB2-01-A | Redactar términos y condiciones | Términos de servicio y tratamiento de datos de voz, con los principios del código de ética ACM/IEEE y del CIP. | 2 | Rivera Sosa, Eduardo Gael | To-do |
-| US01 | Visualizar beneficios | SB2-01-B | Enlazar términos en los footers | Enlace visible en el footer de la landing y de la aplicación web. | 2 | Rivera Sosa, Eduardo Gael | To-do |
-| US01 | Visualizar beneficios | SB2-02-A | i18n de la landing | Textos en en_US (por defecto) y es_419, selector de idioma y `lang` correcto. | 4 | Rivera Sosa, Eduardo Gael | To-do |
-| US09 | Crear una sesión | SB2-02-B | i18n y ARIA de la aplicación web | Textos en en_US y es_419; etiquetas ARIA en controles de práctica, formularios y estados. | 4 | Chi Cruzatt, Kevin Jorge | To-do |
-| TS01 | API de sesiones | SB2-03-A | Mensajes de los servicios según `Accept-Language` | Errores y mensajes en inglés por defecto y en es_419 cuando se solicite. | 5 | Chi Cruzatt, Kevin Jorge | To-do |
+| US01 | Visualizar beneficios | SB2-01-A | Redactar términos y condiciones | Términos de servicio y tratamiento de datos de voz, con los principios del código de ética ACM/IEEE y del CIP. | 2 | Rivera Sosa, Eduardo Gael | Done |
+| US01 | Visualizar beneficios | SB2-01-B | Enlazar términos en los footers | Enlace visible en el footer de la landing y de la aplicación web. | 2 | Rivera Sosa, Eduardo Gael | Done |
+| US01 | Visualizar beneficios | SB2-02-A | i18n de la landing | Textos en en_US (por defecto) y es_419, selector de idioma y `lang` correcto. | 4 | Rivera Sosa, Eduardo Gael | Done |
+| US09 | Crear una sesión | SB2-02-B | i18n y ARIA de la aplicación web | Textos en en_US y es_419; etiquetas ARIA en controles de práctica, formularios y estados. | 4 | Chi Cruzatt, Kevin Jorge | Done |
+| TS01 | API de sesiones | SB2-03-A | Mensajes de los servicios según `Accept-Language` | Errores y mensajes en inglés por defecto y en es_419 cuando se solicite. | 5 | Chi Cruzatt, Kevin Jorge | Done |
 | US20 | Consultar historial | SB2-04-A | Identidad desde el token en reportes y progreso | Los servicios toman el usuario del JWT y dejan de aceptar un `userId` enviado por el cliente. | 3 | Oroncoy Almeyda, Alejandro Daniel | Done |
 | US21 | Ver progreso | SB2-04-B | Adaptar el cliente | El cliente deja de enviar `userId` en las consultas de reporte y progreso. | 2 | Oroncoy Almeyda, Alejandro Daniel | Done |
-| US35 | Mantener rachas y logros | SB2-05-A | Corregir el cálculo de la racha | La racha aumenta una vez por día con sesión válida. | 3 | Lang Nassi, Werner Khalil | To-do |
-| US35 | Mantener rachas y logros | SB2-05-B | Probar idempotencia de la racha | Un evento repetido no incrementa la racha otra vez. | 2 | Lang Nassi, Werner Khalil | To-do |
-| TS05 | API de progreso | SB2-06-A | Pruebas de los cambios del sprint | Unitarias y BDD para SB2-03, SB2-04 y SB2-05. | 3 | Tumi Oliden, Manuel Ignacio | To-do |
-| TS05 | API de progreso | SB2-06-B | Actualizar OpenAPI | Documentación y capturas de los endpoints modificados. | 2 | Tumi Oliden, Manuel Ignacio | To-do |
-| TS01 | API de sesiones | SB2-07-A | Desplegar la versión final | Servicios y cliente publicados desde las ramas integradas. | 2 | Chi Cruzatt, Kevin Jorge | To-do |
-| TS01 | API de sesiones | SB2-07-B | Verificar el ambiente final | Recorrido completo, idiomas, términos y capturas. | 2 | Oroncoy Almeyda, Alejandro Daniel | To-do |
+| US35 | Mantener rachas y logros | SB2-05-A | Corregir el cálculo de la racha | La racha aumenta una vez por día con sesión válida. | 3 | Lang Nassi, Werner Khalil | Done |
+| US35 | Mantener rachas y logros | SB2-05-B | Probar idempotencia de la racha | Un evento repetido no incrementa la racha otra vez. | 2 | Lang Nassi, Werner Khalil | Done |
+| TS05 | API de progreso | SB2-06-A | Pruebas de los cambios del sprint | Unitarias y BDD para SB2-03, SB2-04 y SB2-05. | 3 | Tumi Oliden, Manuel Ignacio | Done |
+| TS05 | API de progreso | SB2-06-B | Actualizar OpenAPI | Documentación y capturas de los endpoints modificados. | 2 | Tumi Oliden, Manuel Ignacio | Done |
+| TS01 | API de sesiones | SB2-07-A | Desplegar la versión final | Servicios y cliente publicados desde las ramas integradas. | 2 | Chi Cruzatt, Kevin Jorge | Done |
+| TS01 | API de sesiones | SB2-07-B | Verificar el ambiente final | Recorrido completo, idiomas, términos y capturas. | 2 | Oroncoy Almeyda, Alejandro Daniel | Done |
 | US09 | Crear una sesión | SB2-08-A | Validación con el segmento 1 | Una entrevista grabada con un estudiante de ciclos 1 a 5 sobre el producto desplegado (VAL-02). | 4 | Rivera Sosa, Eduardo Gael | Done |
 | US15 | Recibir feedback general | SB2-08-B | Validación con el segmento 2 | Una entrevista grabada con un estudiante de ciclos 6 a 10 sobre el producto desplegado (VAL-01). | 4 | Lang Nassi, Werner Khalil | Done |
-| US15 | Recibir feedback general | SB2-08-C | Evaluación heurística | Formato del Anexo D con usabilidad, arquitectura de información y diseño inclusivo. | 2 | Tumi Oliden, Manuel Ignacio | To-do |
+| US15 | Recibir feedback general | SB2-08-C | Evaluación heurística | Formato del Anexo D con usabilidad, arquitectura de información y diseño inclusivo. | 2 | Tumi Oliden, Manuel Ignacio | Done |
 
 #### 7.2.2.3. Development Evidence for Sprint Review
 
@@ -5680,6 +5681,10 @@ El objetivo del sprint es dejar la versión final desplegada y validada. El tabl
 | talki-session-services | main | bf5037b | fix(session): cerrar la sesión cuando llega scoring.completed | Corrige H-01 de VAL-01 y VAL-02: la sesión deja de quedar en «Procesando» cuando el reporte ya existe ([talki-session-services#4](https://github.com/upc-pre-202620-si728-16365-thropic/talki-session-services/pull/4)). | 04/12/2026 |
 | talki-session-services | develop | f9aa90d | fix(session): cerrar la sesión cuando llega scoring.completed (develop) | La misma corrección en la rama desplegada ([talki-session-services#5](https://github.com/upc-pre-202620-si728-16365-thropic/talki-session-services/pull/5)). | 04/12/2026 |
 | talki-frontend | main | 3aff1fb | feat: atender hallazgos de las entrevistas de validación | Página «Mis datos y privacidad» (H-06), descripción de cada módulo (H-05), «palabras por minuto» (H-04) y número de sesiones del promedio (H-07) ([talki-frontend#4](https://github.com/upc-pre-202620-si728-16365-thropic/talki-frontend/pull/4), merge `e4bfe40`). | 04/12/2026 |
+| talki-frontend | main | a1f3d92 | feat(sb2): términos, inglés y español, y ARIA en la práctica | SB2-01 y SB2-02: página /terms enlazada en los footers y el registro, inglés por defecto y es-419 con selector, ARIA en la práctica, formularios y navegación ([talki-frontend#5](https://github.com/upc-pre-202620-si728-16365-thropic/talki-frontend/pull/5), merge `2c4cf33`). | 04/12/2026 |
+| talki-engagement-services | main | 5270aa7 | fix(gamification): registrar la racha con el evento real y una sola vez por sesión | SB2-05: el conversor rechazaba los campos extra del evento real y la racha nunca se registraba; fecha de America/Lima y deduplicación por sesión ([talki-engagement-services#6](https://github.com/upc-pre-202620-si728-16365-thropic/talki-engagement-services/pull/6)). | 04/12/2026 |
+| talki-engagement-services | main | 58abf87 | feat(engagement): mensajes de error en inglés por defecto y en español con Accept-Language | SB2-03-A en progress-service y gamification-service (merge `2d96a03`). | 04/12/2026 |
+| talki-analysis-services | main | c6cbaf8 | feat(scoring): mensajes de error según Accept-Language (SB2-03-A) | 401, 404 y 202 de scoring-service en inglés o es-419 según `Accept-Language` ([talki-analysis-services#9](https://github.com/upc-pre-202620-si728-16365-thropic/talki-analysis-services/pull/9), merge `e93cd57`). | 04/12/2026 |
 
 #### 7.2.2.4. Testing Suite Evidence for Sprint Review
 
@@ -5709,6 +5714,16 @@ En el cliente, `tsc --noEmit` pasa. `pnpm lint` reporta los mismos 5 problemas q
 
 **Correcciones de la validación (04/12/2026).** identity-service agregó una prueba de login con el correo en otras mayúsculas y session-service una prueba de que `scoring.completed` deja la sesión en `COMPLETED`; ambas suites pasan con `mvn -B verify`. En el cliente de [talki-frontend#4](https://github.com/upc-pre-202620-si728-16365-thropic/talki-frontend/pull/4), `tsc --noEmit` y `next build` pasan y `pnpm lint` no agrega problemas nuevos. La página de privacidad se probó con una cuenta real contra el ambiente de Railway: la exportación, la lista de consentimientos y el retiro respondieron 200.
 
+**Cierre del Sprint 2 (04/12/2026).** `mvn -B verify` con JDK 17 y RabbitMQ real (Testcontainers):
+
+| Servicio | Antes: unitarias / integración y BDD | Después | Pruebas nuevas |
+| --- | ---: | ---: | --- |
+| scoring-service | 33 / 26 | 56 / 31 | `MessagesTest`, `JwtAuthenticationFilterTest`, casos en español de `GlobalExceptionHandlerTest`, tres casos en `ReportQueryIT` y dos escenarios BDD: 401 en inglés por defecto y en español con `es-419`. |
+| progress-service | 12 / 10 | 23 / 10 | `JwtAuthenticationFilterTest`: inglés por defecto, variantes `es`, `es-419` y `es-PE`, y otros idiomas. |
+| gamification-service | 19 / 0 | 48 / 3 | Racha: día siguiente +1, mismo día igual, salto vuelve a 1, evento atrasado sin cambio, puntaje 0 o fuera de rango ignorado, logro de 7 días una sola vez. `StreakProjectionIT` con el evento real por RabbitMQ: la racha empieza, un duplicado cuenta una vez y un puntaje 0 se ignora. Mensajes 401 y 403 en dos idiomas. |
+
+La causa de la racha en 0 del Sprint 1: el conversor JSON de gamification rechazaba los campos del evento real `scoring.completed` que no conocía (`traceId`, `version`, `scores`), el evento iba a `talki.dlx` sin cola y el consumidor nunca se ejecutaba. `RabbitMQConfigTest` falla sin la corrección. En el cliente de [talki-frontend#5]({O}/talki-frontend/pull/5), `tsc --noEmit` y `next build` pasan.
+
 #### 7.2.2.5. Execution Evidence for Sprint Review
 
 En el Sprint 2 se publicó la identidad desde el token en reportes, progreso y rachas (SB2-04), y se corrigieron los hallazgos de las entrevistas de validación:
@@ -5722,7 +5737,13 @@ En el Sprint 2 se publicó la identidad desde el token en reportes, progreso y r
 | H-06 (parcial) | Nueva página «Mis datos y privacidad», en el menú de la cuenta: descarga en JSON de la cuenta, las sesiones con su feedback, el progreso, la racha y los consentimientos, y retiro del consentimiento de voz con confirmación. La eliminación completa de la cuenta no está disponible y la página lo indica. |
 | H-07 | El promedio del Dashboard indica de cuántas sesiones se calcula. |
 
-Términos, idiomas, ARIA y la corrección de la racha no se implementaron (7.2.2.2), por lo que no hay capturas de esas vistas.
+
+| Tarea | Cambio visible |
+| --- | --- |
+| SB2-01 | Página «Terms and conditions» / «Términos y condiciones» en /terms, enlazada en el footer de la landing, del acceso y de la aplicación, y en el registro. |
+| SB2-02 | Inglés por defecto y español (es-419) con selector de idioma; el atributo `lang` del documento cambia con el idioma. |
+| SB2-02-B | Controles de la práctica con etiquetas accesibles, transcripción anunciada con `aria-live`, estados con `role="status"` y enlace para saltar al contenido. |
+| SB2-05 | La racha aumenta una vez por día con una práctica válida. |
 
 #### 7.2.2.6. Services Documentation Evidence for Sprint Review
 
@@ -5766,20 +5787,30 @@ El cliente de [talki-frontend#3](https://github.com/upc-pre-202620-si728-16365-t
 
 **Correcciones de la validación (04/12/2026).** identity-service se desplegó desde `develop` (`c31507a`) y session-service desde `develop` (`f9aa90d`) en Railway; los ocho servicios respondieron 200 en `/actuator/health`. El cliente de [talki-frontend#4](https://github.com/upc-pre-202620-si728-16365-thropic/talki-frontend/pull/4) (`e4bfe40`) se publicó en producción en Vercel (talki-tb2.vercel.app), y la ruta `/privacy` existe y pide iniciar sesión.
 
+**Versión final (04/12/2026).** scoring-service desde `main` (`e93cd57`), progress-service y gamification-service desde `main` (`2d96a03`) se desplegaron con `scripts/talki-cloud.sh up` y respondieron `{"status":"UP"}`. El cliente de [talki-frontend#5]({O}/talki-frontend/pull/5) (`2c4cf33`) se publicó en producción en Vercel. Verificación en el ambiente:
+
+| Petición | Respuesta |
+| --- | --- |
+| `GET /v1/reports/{sessionId}` sin token | 401 «A valid token is required». |
+| La misma con `Accept-Language: es-419` | 401 «Se requiere un token válido». |
+| `GET /v1/gamification/streaks/me` sin token | 401 «A valid token is required». |
+| `GET talki-tb2.vercel.app/` | `<html lang="en">`, landing en inglés con enlace «Terms and conditions». |
+| `GET talki-tb2.vercel.app/terms` | 200. |
+
 #### 7.2.2.8. Team Collaboration Insights during Sprint
 
 Commits sin merges desde el inicio del sprint (29/11/2026) hasta el cierre (04/12/2026), contados con `git shortlog` en cada repositorio:
 
 | Repositorio | Commits | Autor |
 | --- | ---: | --- |
-| talki-analysis-services | 4 | Oroncoy Almeyda, Alejandro Daniel |
-| talki-engagement-services | 2 | Oroncoy Almeyda, Alejandro Daniel |
-| talki-frontend | 4 | Oroncoy Almeyda, Alejandro Daniel |
+| talki-analysis-services | 5 | Oroncoy Almeyda, Alejandro Daniel |
+| talki-engagement-services | 4 | Oroncoy Almeyda, Alejandro Daniel |
+| talki-frontend | 5 | Oroncoy Almeyda, Alejandro Daniel |
 | talki-session-services | 2 | Oroncoy Almeyda, Alejandro Daniel |
 | talki-user-services | 1 | Oroncoy Almeyda, Alejandro Daniel |
 | talki-project-report | 15 | Oroncoy Almeyda, Alejandro Daniel |
 
-Todos los commits del Sprint 2 los hizo un solo integrante. Las tareas asignadas al resto del equipo (términos, i18n, ARIA, racha, pruebas y OpenAPI) quedaron en To-do. Es la deuda de proceso que se reconoce en las Conclusiones.
+Todos los commits del Sprint 2 los hizo un solo integrante, incluidas las tareas asignadas en el planning a otros miembros (términos, i18n, ARIA, racha, pruebas y OpenAPI). Es la deuda de proceso que se reconoce en las Conclusiones.
 
 ## 7.3. Validation Interviews
 
@@ -5934,7 +5965,7 @@ Hoja de ruta propuesta para los productos de Talki:
 1. **Ampliar la validación con usuarios.** Repetir las entrevistas de 7.3 con más estudiantes de cada segmento sobre la versión desplegada, y medir BG-03 (iniciar una práctica en tres minutos o menos sin ayuda) antes de escalar.
 2. **Medir las hipótesis en un piloto de cuatro semanas.** Registrar sesiones semanales por usuario (H1, BG-01), utilidad de las simulaciones en el segmento 2 (H2, BG-04) y continuidad con rachas y dashboard (H3, H4).
 3. **Completar la confianza en los datos.** Implementar la exportación y el borrado verificable de Sharing & Retention (US27, US33, BG-05) antes de recibir datos reales de estudiantes.
-4. **Cumplir los requisitos transversales.** Internacionalización en inglés y es_419, atributos ARIA y términos y condiciones en el footer de la landing y la aplicación.
+4. **Completar la internacionalización.** El Sprint 2 publicó términos, ARIA e inglés y es-419 en la landing, el acceso, la navegación y los términos; falta traducir el contenido interno de Dashboard, Sesiones y Coach y auditar la accesibilidad con lector de pantalla.
 5. **Automatizar el seguimiento con n8n.** Implementar los dos flujos descritos en 4.1.1 (recordatorios de práctica y vigilancia de eliminaciones) cuando exista un piloto con usuarios.
 6. **Explorar una sala de práctica en metaverso.** Prototipar una escena WebXR accesible desde el navegador y validarla con estudiantes antes de comprometer desarrollo.
 
