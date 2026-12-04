@@ -5631,13 +5631,13 @@ El Sprint 2 cierra la versión final de Talki para el TF. Parte de lo que quedó
 | Sprint # | Sprint 2 |
 | --- | --- |
 | **Sprint Planning Background** | |
-| Date | Por confirmar (propuesta: lunes 30/11/2026). |
-| Time | Por confirmar (propuesta: después de la clase de las 16:00). |
-| Location | Por confirmar (propuesta: Google Meet). |
+| Date | [COMPLETAR: dd/mm/2026] |
+| Time | [COMPLETAR: hh:mm–hh:mm] |
+| Location | [COMPLETAR: Google Meet o lugar] |
 | Prepared By | Oroncoy Almeyda, Alejandro Daniel |
-| Attendees (to planning meeting) | Por registrar con la asistencia real. |
+| Attendees (to planning meeting) | [COMPLETAR: integrantes presentes] |
 | Sprint 1 Review Summary | Primera versión desplegada: ocho servicios en Railway con PostgreSQL y RabbitMQ, y el cliente en Vercel. Se verificó el recorrido completo (registro, consentimiento, práctica, cierre, análisis, reporte y progreso), la autorización por propietario y la persistencia tras volver a desplegar. Las suites de sesiones, identidad y notificaciones suman 217 pruebas sin fallos, y análisis y progreso tienen aceptación BDD con RabbitMQ real. Gemini Live respondió en audio desde el ambiente publicado. De 24 tareas: 14 hechas, 1 parcial (racha de gamificación en 0), 7 sin commit verificable (SB1-01-B, SB1-01-C, SB1-02-C, SB1-03-D, SB1-06-A, SB1-06-B, SB1-06-C) y 2 por hacer (entrevistas de validación y heurísticas). |
-| Sprint 1 Retrospective Summary | Por completar con las opiniones de los integrantes en el planning. |
+| Sprint 1 Retrospective Summary | [COMPLETAR: qué funcionó, qué no y qué cambia el equipo en el Sprint 2] |
 | **Sprint Goal & User Stories** | |
 | Sprint 2 Goal | Propuesta: cerrar la versión final de Talki cumpliendo términos, i18n y accesibilidad, corregir los pendientes del Sprint 1 y validar el producto desplegado con ambos segmentos. Métrica: 8 PBIs en Done con evidencia y al menos 3 entrevistas de validación por segmento registradas. |
 | Sprint 2 Velocity | Propuesta: 26 SP (46 h) en la ventana del 30/11 al 03/12. Confirmar con la capacidad real de cada integrante. |
@@ -5655,7 +5655,7 @@ El objetivo del sprint es dejar la versión final desplegada y validada. El tabl
 | US09 | Crear una sesión | SB2-02-B | i18n y ARIA de la aplicación web | Textos en en_US y es_419; etiquetas ARIA en controles de práctica, formularios y estados. | 4 | Chi Cruzatt, Kevin Jorge | To-do |
 | TS01 | API de sesiones | SB2-03-A | Mensajes de los servicios según `Accept-Language` | Errores y mensajes en inglés por defecto y en es_419 cuando se solicite. | 5 | Chi Cruzatt, Kevin Jorge | To-do |
 | US20 | Consultar historial | SB2-04-A | Identidad desde el token en reportes y progreso | Los servicios toman el usuario del JWT y dejan de aceptar un `userId` enviado por el cliente. | 3 | Oroncoy Almeyda, Alejandro Daniel | Done |
-| US21 | Ver progreso | SB2-04-B | Adaptar el cliente | El cliente deja de enviar `userId` en las consultas de reporte y progreso. | 2 | Oroncoy Almeyda, Alejandro Daniel | To-Review |
+| US21 | Ver progreso | SB2-04-B | Adaptar el cliente | El cliente deja de enviar `userId` en las consultas de reporte y progreso. | 2 | Oroncoy Almeyda, Alejandro Daniel | Done |
 | US35 | Mantener rachas y logros | SB2-05-A | Corregir el cálculo de la racha | La racha aumenta una vez por día con sesión válida. | 3 | Lang Nassi, Werner Khalil | To-do |
 | US35 | Mantener rachas y logros | SB2-05-B | Probar idempotencia de la racha | Un evento repetido no incrementa la racha otra vez. | 2 | Lang Nassi, Werner Khalil | To-do |
 | TS05 | API de progreso | SB2-06-A | Pruebas de los cambios del sprint | Unitarias y BDD para SB2-03, SB2-04 y SB2-05. | 3 | Tumi Oliden, Manuel Ignacio | To-do |
@@ -5668,7 +5668,14 @@ El objetivo del sprint es dejar la versión final desplegada y validada. El tabl
 
 #### 7.2.2.3. Development Evidence for Sprint Review
 
-Pendiente: tabla de commits por repositorio (Repository, Branch, Commit Id, Commit Message, Commit Message Body, Committed on) al cerrar las tareas.
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (DD/MM/YYYY) |
+| --- | --- | --- | --- | --- | --- |
+| talki-analysis-services | main | de0e334 | feat(sb2-04): tomar al propietario del reporte desde el JWT | scoring-service valida el JWT y consulta el reporte con el usuario del token. | 29/11/2026 |
+| talki-analysis-services | main | 6ce9024 | fix(sb2-04): exigir token salvo en rutas públicas | Lista de rutas públicas en lugar de prefijos protegidos; una ruta codificada pide token. | 29/11/2026 |
+| talki-engagement-services | main | 512f4fa | feat(sb2-04): progreso y rachas del estudiante del JWT | progress-service y gamification-service toman al usuario del token; nuevo `/streaks/me`. | 29/11/2026 |
+| talki-engagement-services | main | b4a1678 | fix(sb2-04): una ruta codificada no se salta el filtro JWT | Corrección del hallazgo de la revisión de Codex. | 29/11/2026 |
+| talki-frontend | main | f0c37d6 | feat(sb2-04): pedir progreso y racha sin declarar userId | El cliente deja de enviar `userId` y usa `/streaks/me`. | 29/11/2026 |
+| [COMPLETAR: repositorio] | [COMPLETAR: rama] | [COMPLETAR: id] | [COMPLETAR: mensaje] | [COMPLETAR: descripción] | [COMPLETAR: fecha] |
 
 #### 7.2.2.4. Testing Suite Evidence for Sprint Review
 
@@ -5746,7 +5753,7 @@ Pendiente: analíticos de colaboración y commits de cada integrante en el Sprin
 
 ## 7.3. Validation Interviews
 
-**Las entrevistas de validación no se realizaron en este ciclo.** El protocolo queda preparado para el piloto (ver Recomendaciones).
+**Estado:** las entrevistas se aplican sobre la versión publicada en talki-tb2.vercel.app. Entrevistas realizadas: [COMPLETAR: número] de 6 previstas ([COMPLETAR: n] del segmento de ciclos 1 a 5 y [COMPLETAR: n] del segmento de ciclos 6 a 10).
 
 ### 7.3.1. Diseño de entrevistas
 
@@ -5771,36 +5778,53 @@ QAS-USA-01 propone que al menos el 90 % prepare una sesión válida en tres minu
 
 ### 7.3.2. Registro de entrevistas
 
-**Estado: movidas al Sprint 2 (revisado el 14/11/2026).** Las sesiones de validación no se realizaron durante el Sprint 1; el producto ya está desplegado (7.2.1.7), por lo que pueden aplicarse sobre la versión publicada. No se dispone de evidencia de sesiones de validación en esta revisión. Se deja preparado el registro mínimo de seis participantes, sin asignar identidades o respuestas ficticias. Los videos de validación permanecen pendientes por acuerdo del equipo.
+Las sesiones se aplican sobre la versión publicada (7.2.1.7). Cada fila se completa solo con datos autorizados por el participante y tomados de la grabación.
 
-| Registro | Segmento previsto | Identidad, edad, distrito y fecha | Dispositivo / versión | Stream, inicio y duración | Resumen y tareas |
+| Registro | Segmento | Nombre, edad, distrito y fecha | Dispositivo / versión | Stream, inicio y duración | Resumen y tareas |
 | --- | --- | --- | --- | --- | --- |
-| VAL-01 | Ciclos iniciales | Por registrar con autorización. | Por registrar. | Pendiente. | Pendiente de sesión. |
-| VAL-02 | Ciclos iniciales | Por registrar con autorización. | Por registrar. | Pendiente. | Pendiente de sesión. |
-| VAL-03 | Ciclos iniciales | Por registrar con autorización. | Por registrar. | Pendiente. | Pendiente de sesión. |
-| VAL-04 | Ciclos superiores | Por registrar con autorización. | Por registrar. | Pendiente. | Pendiente de sesión. |
-| VAL-05 | Ciclos superiores | Por registrar con autorización. | Por registrar. | Pendiente. | Pendiente de sesión. |
-| VAL-06 | Ciclos superiores | Por registrar con autorización. | Por registrar. | Pendiente. | Pendiente de sesión. |
+| VAL-01 | [COMPLETAR: ciclos 1 a 5 o 6 a 10] | [COMPLETAR: nombre autorizado], [COMPLETAR: edad] años, [COMPLETAR: distrito], [COMPLETAR: dd/mm/2026] | [COMPLETAR: laptop o celular, navegador] · talki-tb2.vercel.app | [COMPLETAR: enlace de Stream], [COMPLETAR: mm:ss], [COMPLETAR: duración] | [COMPLETAR: tareas completadas sin ayuda y dificultad principal] |
+| VAL-02 | [COMPLETAR: segmento] | [COMPLETAR: nombre, edad, distrito y fecha] | [COMPLETAR: dispositivo] | [COMPLETAR: enlace, inicio y duración] | [COMPLETAR: resumen] |
+| VAL-03 | [COMPLETAR: segmento] | [COMPLETAR: nombre, edad, distrito y fecha] | [COMPLETAR: dispositivo] | [COMPLETAR: enlace, inicio y duración] | [COMPLETAR: resumen] |
+| VAL-04 | [COMPLETAR: segmento] | [COMPLETAR: nombre, edad, distrito y fecha] | [COMPLETAR: dispositivo] | [COMPLETAR: enlace, inicio y duración] | [COMPLETAR: resumen] |
+| VAL-05 | [COMPLETAR: segmento] | [COMPLETAR: nombre, edad, distrito y fecha] | [COMPLETAR: dispositivo] | [COMPLETAR: enlace, inicio y duración] | [COMPLETAR: resumen] |
+| VAL-06 | [COMPLETAR: segmento] | [COMPLETAR: nombre, edad, distrito y fecha] | [COMPLETAR: dispositivo] | [COMPLETAR: enlace, inicio y duración] | [COMPLETAR: resumen] |
+
+**VAL-01: detalle de la sesión**
+
+| Tarea | Resultado (sin ayuda / con ayuda / no completada) | Tiempo | Observación |
+| --- | --- | --- | --- |
+| V01 Propuesta | [COMPLETAR] | [COMPLETAR: mm:ss] | [COMPLETAR: qué entendió de la landing] |
+| V02 Preparación | [COMPLETAR] | [COMPLETAR: mm:ss] | [COMPLETAR: errores, permisos y consentimiento] |
+| V03 Práctica | [COMPLETAR] | [COMPLETAR: mm:ss] | [COMPLETAR: estado de la práctica y cierre] |
+| V04 Feedback | [COMPLETAR] | [COMPLETAR: mm:ss] | [COMPLETAR: cómo interpretó el puntaje y qué mejoraría] |
+| V05 Continuidad | [COMPLETAR] | [COMPLETAR: mm:ss] | [COMPLETAR: historial y progreso] |
+| V06 Privacidad | [COMPLETAR] | [COMPLETAR: mm:ss] | [COMPLETAR: exportación y eliminación] |
+
+**Cita del participante (con permiso):** «[COMPLETAR: cita textual tomada de la grabación]» ([COMPLETAR: intervalo mm:ss–mm:ss]).
+
+**Síntesis:** [COMPLETAR: qué confirmó la sesión, qué fue confuso y qué cambio se propone].
+
+**QAS-USA-01:** [COMPLETAR: n] de [COMPLETAR: n] participantes prepararon una sesión válida en tres minutos o menos sin ayuda ([COMPLETAR: %]).
 
 Por cada entrevista se incorporará captura enlazada al video, datos autorizados, segmento, fecha e intervalo de reproducción; tareas completadas, ayuda ofrecida, observaciones y síntesis interpretativa. Se consolidará un MP4 con títulos por participante, publicado en el canal Stream indicado por el docente. La edición prevista por entrevista es de tres a cinco minutos, según el Anexo C del enunciado.
 
 ### 7.3.3. Evaluaciones según heurísticas
 
-Se evaluarán usabilidad, arquitectura de información y diseño inclusivo usando el formato del Anexo D del enunciado. El registro separará evidencia observada, interpretación, severidad, recomendación y decisión. La siguiente matriz define qué observar; sus campos de resultados permanecen pendientes hasta realizar las sesiones.
+Se evaluarán usabilidad, arquitectura de información y diseño inclusivo usando el formato del Anexo D del enunciado. El registro separará evidencia observada, interpretación, severidad, recomendación y decisión. La siguiente matriz define qué observar y registra el resultado de las sesiones.
 
 | Dimensión | Criterio y situación a observar | Evidencia requerida | Resultado |
 | --- | --- | --- | --- |
-| Usabilidad | Visibilidad de preparación, escucha, pausa, análisis y finalización. | Tarea V02–V04, pantalla e intervalo; errores y explicación del participante. | Por evaluar. |
-| Usabilidad | Control, cancelación, recuperación de permiso denegado o desconexión. | Ruta intentada, ayuda requerida y recuperación conseguida. | Por evaluar. |
-| Usabilidad | Correspondencia de feedback con evidencia y claridad de mensajes. | Interpretación de puntuación y recomendación sin inducir respuestas. | Por evaluar. |
-| Arquitectura de información | Etiquetas y agrupación de práctica, historial, progreso y privacidad. | Búsqueda inicial y ruta seguida en V05–V06. | Por evaluar. |
-| Arquitectura de información | Encontrabilidad y orientación dentro del recorrido. | Retrocesos, elección de navegación, filtros y elementos no encontrados. | Por evaluar. |
-| Diseño inclusivo | Legibilidad, contraste, foco visible, teclado y orden de lectura. | Dispositivo, método de entrada, captura y barrera concreta. | Por evaluar. |
-| Diseño inclusivo | Alternativas a audio/color y comprensión de consentimiento y eliminación. | Interpretación, recurso alternativo disponible y dificultad observada. | Por evaluar. |
+| Usabilidad | Visibilidad de preparación, escucha, pausa, análisis y finalización. | Tarea V02–V04, pantalla e intervalo; errores y explicación del participante. | [COMPLETAR: hallazgo, participante/tarea y severidad 0–4] |
+| Usabilidad | Control, cancelación, recuperación de permiso denegado o desconexión. | Ruta intentada, ayuda requerida y recuperación conseguida. | [COMPLETAR: hallazgo, participante/tarea y severidad 0–4] |
+| Usabilidad | Correspondencia de feedback con evidencia y claridad de mensajes. | Interpretación de puntuación y recomendación sin inducir respuestas. | [COMPLETAR: hallazgo, participante/tarea y severidad 0–4] |
+| Arquitectura de información | Etiquetas y agrupación de práctica, historial, progreso y privacidad. | Búsqueda inicial y ruta seguida en V05–V06. | [COMPLETAR: hallazgo, participante/tarea y severidad 0–4] |
+| Arquitectura de información | Encontrabilidad y orientación dentro del recorrido. | Retrocesos, elección de navegación, filtros y elementos no encontrados. | [COMPLETAR: hallazgo, participante/tarea y severidad 0–4] |
+| Diseño inclusivo | Legibilidad, contraste, foco visible, teclado y orden de lectura. | Dispositivo, método de entrada, captura y barrera concreta. | [COMPLETAR: hallazgo, participante/tarea y severidad 0–4] |
+| Diseño inclusivo | Alternativas a audio/color y comprensión de consentimiento y eliminación. | Interpretación, recurso alternativo disponible y dificultad observada. | [COMPLETAR: hallazgo, participante/tarea y severidad 0–4] |
 
 Cada hallazgo tendrá ID, participante/tarea, heurística, evidencia, frecuencia, severidad 0–4, recomendación, responsable y estado. La severidad 0 indica ausencia de problema; 1 cosmético; 2 menor; 3 mayor; 4 impide una tarea esencial. Se debe justificar la severidad por impacto, frecuencia y recuperación. No se asigna una nota ni se afirma accesibilidad certificada a partir de la existencia de mock-ups.
 
-El análisis final agrupará problemas por segmento y dispositivo, priorizará los bloqueos, enlazará cada decisión con una historia y conservará las versiones anterior y corregida. El resultado de esta sección se obtendrá en el Sprint 2, junto con las entrevistas.
+El análisis final agrupará problemas por segmento y dispositivo, priorizará los bloqueos, enlazará cada decisión con una historia y conservará las versiones anterior y corregida. 
 
 ## 7.4. Video About-the-Product
 
