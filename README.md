@@ -138,6 +138,7 @@
 | 1.71 | 04/12/2026 | Oroncoy Almeyda, Alejandro Daniel | Sprint 2 completo: las 16 tareas en Done con términos, inglés y es-419, ARIA, racha corregida e idempotente, y mensajes según `Accept-Language` (talki-frontend#5, talki-engagement-services#6, talki-analysis-services#9); pruebas, despliegue y verificación en 7.2.2.3 a 7.2.2.7; tablero de GitHub Projects actualizado. |
 | 1.72 | 04/12/2026 | Oroncoy Almeyda, Alejandro Daniel | Enlace al video de exposición del TF en Microsoft Stream en el anexo Videos de Exposiciones. |
 | 1.73 | 04/12/2026 | Oroncoy Almeyda, Alejandro Daniel | Actualización de afirmaciones superadas: video del TB2 publicado, capturas cubiertas por el video de navegación, i18n del Sprint 2 y documentación del ambiente publicado. |
+| 1.74 | 04/12/2026 | Oroncoy Almeyda, Alejandro Daniel | Video About-the-Product actualizado con testimonio de validación (Stream) y Video About-the-Team incrustado en la landing. |
 
 # Project Report Collaboration Insights
 
@@ -5906,7 +5907,7 @@ Cada hallazgo indica ID, participante y tarea, evidencia, frecuencia, severidad 
 
 ## 7.4. Video About-the-Product
 
-**Estado: publicado el 14/11/2026.** Duración: 1:11 (1920×1080, 30 fps).
+**Estado: publicado el 14/11/2026 y actualizado el 04/12/2026 con el testimonio de validación.** Duración: 1:23 (1920×1080, 30 fps). Versión vigente en Microsoft Stream: [TF_1ASI0728_Talki_About_the_Product_v2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202313397_upc_edu_pe/IQA2aJts6TMBQbbZzfG0-1TXAYRqW2pedGaIyUK9F6jyAFs); la versión de YouTube y la landing conservan el corte original de 1:11.
 
 | Canal | Enlace | Acceso |
 | --- | --- | --- |
@@ -5926,12 +5927,13 @@ El video presenta Talki a estudiantes que necesitan practicar exposiciones, entr
 | 0:43–0:51 | Modos de práctica: exposición, entrevista, defensa de tesis y escenario. |
 | 0:51–1:05 | Progreso (puntaje, racha, ranking) y acceso desde la web y el celular. |
 | 1:05–1:11 | Cierre: «Talki. Habla con confianza.» |
+| 1:11–1:23 | Testimonio de validación de Renzo Uribe (ciclos 1 a 5, VAL-02): «Lo mejor creo que ha sido la implementación del coach, porque eso no te lo da cualquier página». |
 
 **Producción.** Narración generada con ElevenLabs (voz en español con acento peruano), música y efectos de transición generados con la misma herramienta, y animación de las escenas con Remotion. Las pantallas reproducen la interfaz desplegada del cliente web (7.2.1.5) con datos de ejemplo de una usuaria ficticia; no corresponden a resultados de estudiantes reales.
 
 **Landing.** La raíz del cliente web muestra una landing pública para visitantes sin sesión, basada en el diseño de 6.3: propuesta de valor, video About-the-Product, pasos de uso, modos de práctica, segmentos y registro ([talki-frontend#2](https://github.com/upc-pre-202620-si728-16365-thropic/talki-frontend/pull/2)). Con sesión iniciada redirige al dashboard. El registro y el inicio de sesión requieren el backend encendido (7.2.1.7).
 
-**Opiniones de los segmentos.** Las entrevistas de validación (7.3) se realizaron el 04/12/2026, después de publicar este video. Las opiniones autorizadas de cada segmento están en 7.3.2 y en sus videos de Stream; se incorporarán en una versión posterior del video.
+**Testimonio de validación.** La versión del 04/12/2026 cierra con el testimonio positivo de Renzo Uribe (VAL-02), autorizado en su entrevista de validación (7.3.2), como pide el enunciado.
 
 
 # Conclusiones y recomendaciones
@@ -5977,7 +5979,7 @@ Presentación de los cinco integrantes de Thropic, con sus nombres, apellidos y 
 
 **Video:** [Video About-the-Team](https://www.youtube.com/watch?v=K6RUwmhUR2Y).
 
-La versión enlazada acredita presentación individual del equipo. Para TB2 se debe complementar con escenas de trabajo real, retrospectiva y testimonio de actividades y competencias, conforme al Anexo C. Su publicación en Stream e incrustación en la landing deben registrarse con evidencia; no se presume que la presentación existente cubra todo ese contenido.
+El video está incrustado en la landing pública ([talki-tb2.vercel.app](https://talki-tb2.vercel.app/#video)), junto a About-the-Product. Acredita la presentación individual de los integrantes; las escenas de trabajo real y el testimonio de competencias por integrante quedan como mejora para una próxima versión.
 
 # Bibliografía
 
