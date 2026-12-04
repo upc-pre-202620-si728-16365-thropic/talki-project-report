@@ -136,6 +136,7 @@
 | 1.69 | 04/12/2026 | Oroncoy Almeyda, Alejandro Daniel | Atención del feedback del TB2: registro de versiones con la versión 1.52 recuperada y los aportes de Rivera Sosa (1.53) y Lang Nassi (1.56) que constan en el historial de GitHub; retiro de notas de revisión y del enlace caído del cliente anterior; mock-ups web propios en 6.4.3 en lugar de capturas del cliente; 6.5 con captura, enlace publicado y video en Microsoft Stream por aplicación, y prototipo accesible desde el navegador. |
 | 1.70 | 04/12/2026 | Oroncoy Almeyda, Alejandro Daniel | Cierre del Sprint 2: commits de las correcciones de la validación en 7.2.2.3, pruebas y despliegue en Railway y Vercel (7.2.2.4 y 7.2.2.7), cambios visibles por hallazgo (7.2.2.5), commits por integrante (7.2.2.8), priorización actualizada en 7.3.3, planning sin campos por completar y Conclusiones con los resultados de las dos entrevistas. |
 | 1.71 | 04/12/2026 | Oroncoy Almeyda, Alejandro Daniel | Sprint 2 completo: las 16 tareas en Done con términos, inglés y es-419, ARIA, racha corregida e idempotente, y mensajes según `Accept-Language` (talki-frontend#5, talki-engagement-services#6, talki-analysis-services#9); pruebas, despliegue y verificación en 7.2.2.3 a 7.2.2.7; tablero de GitHub Projects actualizado. |
+| 1.72 | 04/12/2026 | Oroncoy Almeyda, Alejandro Daniel | Enlace al video de exposición del TF en Microsoft Stream en el anexo Videos de Exposiciones. |
 
 # Project Report Collaboration Insights
 
@@ -6048,4 +6049,6 @@ World Wide Web Consortium. (s. f.). *Understanding Success Criterion 2.5.8: Targ
 
 **TP:** [Video de exposición del TP](https://drive.google.com/drive/folders/1S1YQ4q0QtCI28OER21HIhHuKYnlDoAwp?usp=sharing).
 
-**TB2:** [Video de exposición del TB2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202313397_upc_edu_pe/IQD95v0l47kfSZbpbt49SymxAapfodxE--5duxSmZy5uWWU) (Microsoft Stream, 18:02). Archivo entregado: `TF_1ASI0728_202620_VIDEO.mp4`.
+**TB2:** [Video de exposición del TB2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202313397_upc_edu_pe/IQD95v0l47kfSZbpbt49SymxAapfodxE--5duxSmZy5uWWU) (Microsoft Stream, 18:02).
+
+**TF:** [Video de exposición del TF](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202313397_upc_edu_pe/IQBwJjX2nhuaTJw9mgSE9d9pAYOGmMfWh3yK8Ac8JkaMKuI) (Microsoft Stream, 29:42). Archivo entregado: `TF_1ASI0728_202620_VIDEO.mp4`.
