@@ -5670,11 +5670,11 @@ El objetivo del sprint es dejar la versión final desplegada y validada. El tabl
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (DD/MM/YYYY) |
 | --- | --- | --- | --- | --- | --- |
-| talki-analysis-services | main | de0e334 | feat(sb2-04): tomar al propietario del reporte desde el JWT | scoring-service valida el JWT y consulta el reporte con el usuario del token. | 29/11/2026 |
-| talki-analysis-services | main | 6ce9024 | fix(sb2-04): exigir token salvo en rutas públicas | Lista de rutas públicas en lugar de prefijos protegidos; una ruta codificada pide token. | 29/11/2026 |
-| talki-engagement-services | main | 512f4fa | feat(sb2-04): progreso y rachas del estudiante del JWT | progress-service y gamification-service toman al usuario del token; nuevo `/streaks/me`. | 29/11/2026 |
-| talki-engagement-services | main | b4a1678 | fix(sb2-04): una ruta codificada no se salta el filtro JWT | Corrección del hallazgo de la revisión de Codex. | 29/11/2026 |
-| talki-frontend | main | f0c37d6 | feat(sb2-04): pedir progreso y racha sin declarar userId | El cliente deja de enviar `userId` y usa `/streaks/me`. | 29/11/2026 |
+| talki-analysis-services | main | 65f0162 | feat(sb2-04): tomar al propietario del reporte desde el JWT | scoring-service valida el JWT y consulta el reporte con el usuario del token. | 29/11/2026 |
+| talki-analysis-services | main | 4ac8bab | fix(sb2-04): exigir token salvo en rutas públicas | Lista de rutas públicas en lugar de prefijos protegidos; una ruta codificada pide token. | 29/11/2026 |
+| talki-engagement-services | main | 72f64c7 | feat(sb2-04): progreso y rachas del estudiante del JWT | progress-service y gamification-service toman al usuario del token; nuevo `/streaks/me`. | 29/11/2026 |
+| talki-engagement-services | main | 35a9471 | fix(sb2-04): una ruta codificada no se salta el filtro JWT | Corrección del hallazgo de la revisión de Codex. | 29/11/2026 |
+| talki-frontend | main | 49d0acb | feat(sb2-04): pedir progreso y racha sin declarar userId | El cliente deja de enviar `userId` y usa `/streaks/me`. | 29/11/2026 |
 | [COMPLETAR: repositorio] | [COMPLETAR: rama] | [COMPLETAR: id] | [COMPLETAR: mensaje] | [COMPLETAR: descripción] | [COMPLETAR: fecha] |
 
 #### 7.2.2.4. Testing Suite Evidence for Sprint Review
@@ -5730,7 +5730,7 @@ Ejemplo de respuesta 401, igual en los tres servicios:
 **SB2-04 en Railway (29/11/2026).** Tras fusionar [talki-analysis-services#8](https://github.com/upc-pre-202620-si728-16365-thropic/talki-analysis-services/pull/8) y [talki-engagement-services#5](https://github.com/upc-pre-202620-si728-16365-thropic/talki-engagement-services/pull/5), se hicieron estos pasos:
 
 1. Se agregó `JWT_SECRET` a scoring-service, progress-service y gamification-service como referencia a la variable de identity-service (`${{identity-service.JWT_SECRET}}`), sin copiar el valor. Los cinco servicios que validan tokens comparten el mismo secreto.
-2. Se desplegó con `scripts/talki-cloud.sh up`: scoring-service desde `main` (`b1b7c80`), progress-service y gamification-service desde `main` (`0ce4bad`), e identity-service desde `develop` (`86971fd`) para la verificación.
+2. Se desplegó con `scripts/talki-cloud.sh up`: scoring-service desde `main` (`594a974`), progress-service y gamification-service desde `main` (`ada05bf`), e identity-service desde `develop` (`86971fd`) para la verificación.
 3. Los cuatro respondieron `{"status":"UP"}` en `/actuator/health`.
 
 Verificación contra el ambiente desplegado, sin token:
