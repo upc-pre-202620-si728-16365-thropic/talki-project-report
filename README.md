@@ -134,6 +134,7 @@
 | 1.67 | 29/11/2026 | Oroncoy Almeyda, Alejandro Daniel | SB2-04 desplegado en Railway: `JWT_SECRET` por referencia en scoring, progress y gamification, despliegue desde `main` y verificación de 401 y OpenAPI en el ambiente (7.2.2.7). SB2-04-A en Done; SB2-04-B espera la publicación del cliente en Vercel. |
 | 1.68 | 04/12/2026 | Oroncoy Almeyda, Alejandro Daniel | Versión final del TF: apartado obligatorio de 4.1.1 con el papel de la IA y la nube y el uso hipotético de n8n (lineamientos del 01/12/2026); Conclusiones y Recomendaciones contrastadas con Problem Statements, supuestos e hipótesis, con hoja de ruta; estado final del Sprint 2 y de las entrevistas de validación; carátula de diciembre. |
 | 1.69 | 04/12/2026 | Oroncoy Almeyda, Alejandro Daniel | Atención del feedback del TB2: registro de versiones con la versión 1.52 recuperada y los aportes de Rivera Sosa (1.53) y Lang Nassi (1.56) que constan en el historial de GitHub; retiro de notas de revisión y del enlace caído del cliente anterior; mock-ups web propios en 6.4.3 en lugar de capturas del cliente; 6.5 con captura, enlace publicado y video en Microsoft Stream por aplicación, y prototipo accesible desde el navegador. |
+| 1.70 | 04/12/2026 | Oroncoy Almeyda, Alejandro Daniel | Cierre del Sprint 2: commits de las correcciones de la validación en 7.2.2.3, pruebas y despliegue en Railway y Vercel (7.2.2.4 y 7.2.2.7), cambios visibles por hallazgo (7.2.2.5), commits por integrante (7.2.2.8), priorización actualizada en 7.3.3, planning sin campos por completar y Conclusiones con los resultados de las dos entrevistas. |
 
 # Project Report Collaboration Insights
 
@@ -5624,20 +5625,20 @@ Las capturas de talki-session-services, talki-engagement-services, talki-project
 
 ### 7.2.2. Sprint 2
 
-El Sprint 2 cierra la versión final de Talki para el TF. Parte de lo que quedó abierto en el Sprint 1 (7.2.1.2) y de los requisitos transversales del enunciado que el producto todavía no cumple: términos y condiciones en el footer, internacionalización con inglés por defecto y es_419, y accesibilidad con atributos ARIA. También incluye las entrevistas de validación movidas desde el Sprint 1. **Estado al cierre (04/12/2026):** SB2-04 terminado, fusionado y desplegado en Railway (7.2.2.4 a 7.2.2.7); el resto de tareas no se ejecutó en el periodo y queda en To-do, sin evidencia que reportar. El detalle de fuentes y responsables está en [docs/tf/plan-entrega-final.md](docs/tf/plan-entrega-final.md).
+El Sprint 2 cierra la versión final de Talki para el TF. Parte de lo que quedó abierto en el Sprint 1 (7.2.1.2) y de los requisitos transversales del enunciado que el producto todavía no cumple: términos y condiciones en el footer, internacionalización con inglés por defecto y es_419, y accesibilidad con atributos ARIA. También incluye las entrevistas de validación movidas desde el Sprint 1. **Estado al cierre (04/12/2026):** SB2-04 terminado, fusionado y desplegado en Railway y Vercel (7.2.2.4 a 7.2.2.7). Las entrevistas de validación SB2-08-A y SB2-08-B se realizaron el 04/12/2026 (7.3), y los hallazgos que encontraron se corrigieron y publicaron el mismo día. Términos, i18n, ARIA, racha, OpenAPI y la evaluación heurística del Anexo D no se ejecutaron en el periodo y quedan en To-do, sin evidencia que reportar. El detalle de fuentes y responsables está en [docs/tf/plan-entrega-final.md](docs/tf/plan-entrega-final.md).
 
 #### 7.2.2.1. Sprint Planning 2
 
 | Sprint # | Sprint 2 |
 | --- | --- |
 | **Sprint Planning Background** | |
-| Date | [COMPLETAR: dd/mm/2026] |
-| Time | [COMPLETAR: hh:mm–hh:mm] |
-| Location | [COMPLETAR: Google Meet o lugar] |
+| Date | 29/11/2026 (propuesta escrita en este documento) |
+| Time | No registrada |
+| Location | Repositorio del informe; no hay acta de una reunión de planning |
 | Prepared By | Oroncoy Almeyda, Alejandro Daniel |
-| Attendees (to planning meeting) | [COMPLETAR: integrantes presentes] |
+| Attendees (to planning meeting) | No registrados. Los responsables de 7.2.2.2 son la propuesta de quien preparó el planning. |
 | Sprint 1 Review Summary | Primera versión desplegada: ocho servicios en Railway con PostgreSQL y RabbitMQ, y el cliente en Vercel. Se verificó el recorrido completo (registro, consentimiento, práctica, cierre, análisis, reporte y progreso), la autorización por propietario y la persistencia tras volver a desplegar. Las suites de sesiones, identidad y notificaciones suman 217 pruebas sin fallos, y análisis y progreso tienen aceptación BDD con RabbitMQ real. Gemini Live respondió en audio desde el ambiente publicado. De 24 tareas: 14 hechas, 1 parcial (racha de gamificación en 0), 7 sin commit verificable (SB1-01-B, SB1-01-C, SB1-02-C, SB1-03-D, SB1-06-A, SB1-06-B, SB1-06-C) y 2 por hacer (entrevistas de validación y heurísticas). |
-| Sprint 1 Retrospective Summary | [COMPLETAR: qué funcionó, qué no y qué cambia el equipo en el Sprint 2] |
+| Sprint 1 Retrospective Summary | Funcionó: desplegar temprano en Railway y Vercel y revisar cada PR, lo que detectó defectos antes de publicar. No funcionó: la racha de gamificación quedó en 0 y las entrevistas de validación no se hicieron. Cambio para el Sprint 2: priorizar la identidad desde el token (SB2-04) y hacer una entrevista de validación por segmento sobre el producto publicado. |
 | **Sprint Goal & User Stories** | |
 | Sprint 2 Goal | Propuesta: cerrar la versión final de Talki cumpliendo términos, i18n y accesibilidad, corregir los pendientes del Sprint 1 y validar el producto desplegado con ambos segmentos. Métrica: 8 PBIs en Done con evidencia y una entrevista de validación registrada por cada segmento objetivo. |
 | Sprint 2 Velocity | Propuesta: 26 SP (46 h) en la ventana del 30/11 al 03/12. Confirmar con la capacidad real de cada integrante. |
@@ -5675,11 +5676,14 @@ El objetivo del sprint es dejar la versión final desplegada y validada. El tabl
 | talki-engagement-services | main | 72f64c7 | feat(sb2-04): progreso y rachas del estudiante del JWT | progress-service y gamification-service toman al usuario del token; nuevo `/streaks/me`. | 29/11/2026 |
 | talki-engagement-services | main | 35a9471 | fix(sb2-04): una ruta codificada no se salta el filtro JWT | Corrección del hallazgo de la revisión de Codex. | 29/11/2026 |
 | talki-frontend | main | 49d0acb | feat(sb2-04): pedir progreso y racha sin declarar userId | El cliente deja de enviar `userId` y usa `/streaks/me`. | 29/11/2026 |
-| [COMPLETAR: repositorio] | [COMPLETAR: rama] | [COMPLETAR: id] | [COMPLETAR: mensaje] | [COMPLETAR: descripción] | [COMPLETAR: fecha] |
+| talki-user-services | develop | 3310fed | fix(identity): aceptar el correo con otras mayúsculas en el login | Corrige H-02 de VAL-01: el login compara el correo sin distinguir mayúsculas ([talki-user-services#6](https://github.com/upc-pre-202620-si728-16365-thropic/talki-user-services/pull/6), merge `c31507a`). | 04/12/2026 |
+| talki-session-services | main | bf5037b | fix(session): cerrar la sesión cuando llega scoring.completed | Corrige H-01 de VAL-01 y VAL-02: la sesión deja de quedar en «Procesando» cuando el reporte ya existe ([talki-session-services#4](https://github.com/upc-pre-202620-si728-16365-thropic/talki-session-services/pull/4)). | 04/12/2026 |
+| talki-session-services | develop | f9aa90d | fix(session): cerrar la sesión cuando llega scoring.completed (develop) | La misma corrección en la rama desplegada ([talki-session-services#5](https://github.com/upc-pre-202620-si728-16365-thropic/talki-session-services/pull/5)). | 04/12/2026 |
+| talki-frontend | main | 3aff1fb | feat: atender hallazgos de las entrevistas de validación | Página «Mis datos y privacidad» (H-06), descripción de cada módulo (H-05), «palabras por minuto» (H-04) y número de sesiones del promedio (H-07) ([talki-frontend#4](https://github.com/upc-pre-202620-si728-16365-thropic/talki-frontend/pull/4), merge `e4bfe40`). | 04/12/2026 |
 
 #### 7.2.2.4. Testing Suite Evidence for Sprint Review
 
-**SB2-04 (29/11/2026, en revisión).** PR: [talki-analysis-services#8](https://github.com/upc-pre-202620-si728-16365-thropic/talki-analysis-services/pull/8), [talki-engagement-services#5](https://github.com/upc-pre-202620-si728-16365-thropic/talki-engagement-services/pull/5) y [talki-frontend#3](https://github.com/upc-pre-202620-si728-16365-thropic/talki-frontend/pull/3). Se ejecutó `mvn -B verify` con JDK 17.0.19 y RabbitMQ real en contenedor, antes y después del cambio. Las suites base pasaban completas; con el cambio siguen pasando y suman 13 pruebas nuevas.
+**SB2-04 (29/11/2026, fusionado y desplegado).** PR: [talki-analysis-services#8](https://github.com/upc-pre-202620-si728-16365-thropic/talki-analysis-services/pull/8), [talki-engagement-services#5](https://github.com/upc-pre-202620-si728-16365-thropic/talki-engagement-services/pull/5) y [talki-frontend#3](https://github.com/upc-pre-202620-si728-16365-thropic/talki-frontend/pull/3). Se ejecutó `mvn -B verify` con JDK 17.0.19 y RabbitMQ real en contenedor, antes y después del cambio. Las suites base pasaban completas; con el cambio siguen pasando y suman 13 pruebas nuevas.
 
 | Servicio | Antes: unitarias / integración y BDD | Después: unitarias / integración y BDD | Pruebas nuevas o cambiadas |
 | --- | ---: | ---: | --- |
@@ -5703,9 +5707,22 @@ Escenario agregado a `scoring-service/src/test/resources/features/feedback_repor
 
 En el cliente, `tsc --noEmit` pasa. `pnpm lint` reporta los mismos 5 problemas que ya tenía `main` (reglas de React sobre `setState` en efectos); ninguno es nuevo.
 
+**Correcciones de la validación (04/12/2026).** identity-service agregó una prueba de login con el correo en otras mayúsculas y session-service una prueba de que `scoring.completed` deja la sesión en `COMPLETED`; ambas suites pasan con `mvn -B verify`. En el cliente de [talki-frontend#4](https://github.com/upc-pre-202620-si728-16365-thropic/talki-frontend/pull/4), `tsc --noEmit` y `next build` pasan y `pnpm lint` no agrega problemas nuevos. La página de privacidad se probó con una cuenta real contra el ambiente de Railway: la exportación, la lista de consentimientos y el retiro respondieron 200.
+
 #### 7.2.2.5. Execution Evidence for Sprint Review
 
-Pendiente: resumen de lo alcanzado, capturas de las vistas nuevas (términos, idiomas, racha) y video de navegación del sprint.
+En el Sprint 2 se publicó la identidad desde el token en reportes, progreso y rachas (SB2-04), y se corrigieron los hallazgos de las entrevistas de validación:
+
+| Hallazgo | Cambio visible en talki-tb2.vercel.app |
+| --- | --- |
+| H-01 | Al llegar el reporte, la sesión pasa a «Completada» en lugar de quedar en «Procesando». |
+| H-02 | El ingreso acepta el correo escrito con otras mayúsculas. |
+| H-04 | El reporte y la práctica en vivo dicen «palabras por minuto» en lugar de «PPM». |
+| H-05 | Cada módulo de la barra lateral muestra para qué sirve: «Tu progreso y puntajes», «Practicar y ver reportes», «Conversar por voz con el coach» y «Rachas y XP de todos». |
+| H-06 (parcial) | Nueva página «Mis datos y privacidad», en el menú de la cuenta: descarga en JSON de la cuenta, las sesiones con su feedback, el progreso, la racha y los consentimientos, y retiro del consentimiento de voz con confirmación. La eliminación completa de la cuenta no está disponible y la página lo indica. |
+| H-07 | El promedio del Dashboard indica de cuántas sesiones se calcula. |
+
+Términos, idiomas, ARIA y la corrección de la racha no se implementaron (7.2.2.2), por lo que no hay capturas de esas vistas.
 
 #### 7.2.2.6. Services Documentation Evidence for Sprint Review
 
@@ -5745,11 +5762,24 @@ Verificación contra el ambiente desplegado, sin token:
 | `GET /v1/gamification/streaks/me`, `/streaks/%6De` y `/v1/%67amification/leaderboard` | 401. |
 | `/v3/api-docs` de los tres servicios | Esquema `bearerAuth`; `/v1/reports/{sessionId}` solo tiene el parámetro `sessionId` y documenta 200, 202, 401 y 404; `/v1/progress/dashboard` no tiene parámetros y documenta 200 y 401. |
 
-El recorrido con una cuenta real queda cubierto por las pruebas de 7.2.2.4; en el ambiente se comprobará desde el cliente al publicar el frontend. **Pendiente:** publicar [talki-frontend#3](https://github.com/upc-pre-202620-si728-16365-thropic/talki-frontend/pull/3) en Vercel (fusionado en `main`; la CLI de Vercel necesita volver a iniciar sesión). El backend nuevo es compatible con el cliente publicado: `/streaks/{userId}` devuelve la racha propia y el `userId` de progreso se ignora.
+El cliente de [talki-frontend#3](https://github.com/upc-pre-202620-si728-16365-thropic/talki-frontend/pull/3) se publicó en Vercel, y el recorrido con una cuenta real se comprobó desde el cliente durante las entrevistas de validación.
+
+**Correcciones de la validación (04/12/2026).** identity-service se desplegó desde `develop` (`c31507a`) y session-service desde `develop` (`f9aa90d`) en Railway; los ocho servicios respondieron 200 en `/actuator/health`. El cliente de [talki-frontend#4](https://github.com/upc-pre-202620-si728-16365-thropic/talki-frontend/pull/4) (`e4bfe40`) se publicó en producción en Vercel (talki-tb2.vercel.app), y la ruta `/privacy` existe y pide iniciar sesión.
 
 #### 7.2.2.8. Team Collaboration Insights during Sprint
 
-Pendiente: analíticos de colaboración y commits de cada integrante en el Sprint 2. Todos deben tener participación en la implementación.
+Commits sin merges desde el inicio del sprint (29/11/2026) hasta el cierre (04/12/2026), contados con `git shortlog` en cada repositorio:
+
+| Repositorio | Commits | Autor |
+| --- | ---: | --- |
+| talki-analysis-services | 4 | Oroncoy Almeyda, Alejandro Daniel |
+| talki-engagement-services | 2 | Oroncoy Almeyda, Alejandro Daniel |
+| talki-frontend | 4 | Oroncoy Almeyda, Alejandro Daniel |
+| talki-session-services | 2 | Oroncoy Almeyda, Alejandro Daniel |
+| talki-user-services | 1 | Oroncoy Almeyda, Alejandro Daniel |
+| talki-project-report | 15 | Oroncoy Almeyda, Alejandro Daniel |
+
+Todos los commits del Sprint 2 los hizo un solo integrante. Las tareas asignadas al resto del equipo (términos, i18n, ARIA, racha, pruebas y OpenAPI) quedaron en To-do. Es la deuda de proceso que se reconoce en las Conclusiones.
 
 ## 7.3. Validation Interviews
 
@@ -5839,7 +5869,7 @@ Se evaluarán usabilidad, arquitectura de información y diseño inclusivo usand
 
 Cada hallazgo indica ID, participante y tarea, evidencia, frecuencia, severidad 0–4 y la recomendación o corrección aplicada. La severidad 0 indica ausencia de problema; 1 cosmético; 2 menor; 3 mayor; 4 impide una tarea esencial. Se debe justificar la severidad por impacto, frecuencia y recuperación. No se asigna una nota ni se afirma accesibilidad certificada a partir de la existencia de mock-ups.
 
-**Priorización.** Los dos bloqueos de mayor severidad, el ingreso por mayúsculas (H-02) y la sesión en «Procesando» (H-01), se corrigieron y desplegaron el 04/12/2026 ([talki-user-services#6](https://github.com/upc-pre-202620-si728-16365-thropic/talki-user-services/pull/6) y [talki-session-services#5](https://github.com/upc-pre-202620-si728-16365-thropic/talki-session-services/pull/5)). La exportación y eliminación de datos (H-06) corresponde a US27 y US33 y queda en la hoja de ruta. La guía de módulos, el detalle del promedio y la reproducción de la grabación (H-05, H-07 y H-08) son mejoras de menor severidad. Con una entrevista por segmento, la frecuencia de cada hallazgo es una señal, no una tasa.
+**Priorización.** Los dos bloqueos de mayor severidad, el ingreso por mayúsculas (H-02) y la sesión en «Procesando» (H-01), se corrigieron y desplegaron el 04/12/2026 ([talki-user-services#6](https://github.com/upc-pre-202620-si728-16365-thropic/talki-user-services/pull/6) y [talki-session-services#5](https://github.com/upc-pre-202620-si728-16365-thropic/talki-session-services/pull/5)). Ese mismo día [talki-frontend#4](https://github.com/upc-pre-202620-si728-16365-thropic/talki-frontend/pull/4) atendió H-04, H-05 y H-07, y parte de H-06: la página «Mis datos y privacidad» permite descargar los datos y retirar el consentimiento de voz. La eliminación completa de la cuenta (US33) necesita un endpoint en identity-service y un evento que borre los datos en sesiones, progreso y gamificación; queda en la hoja de ruta, igual que el ruido de fondo (H-03) y la reproducción de la grabación (H-08). Con una entrevista por segmento, la frecuencia de cada hallazgo es una señal, no una tasa.
 
 ## 7.4. Video About-the-Product
 
@@ -5868,7 +5898,7 @@ El video presenta Talki a estudiantes que necesitan practicar exposiciones, entr
 
 **Landing.** La raíz del cliente web muestra una landing pública para visitantes sin sesión, basada en el diseño de 6.3: propuesta de valor, video About-the-Product, pasos de uso, modos de práctica, segmentos y registro ([talki-frontend#2](https://github.com/upc-pre-202620-si728-16365-thropic/talki-frontend/pull/2)). Con sesión iniciada redirige al dashboard. El registro y el inicio de sesión requieren el backend encendido (7.2.1.7).
 
-**Pendiente.** Las opiniones autorizadas de cada segmento dependen de las entrevistas de validación (7.3), que no se realizaron; se incorporarán en una versión posterior del video.
+**Opiniones de los segmentos.** Las entrevistas de validación (7.3) se realizaron el 04/12/2026, después de publicar este video. Las opiniones autorizadas de cada segmento están en 7.3.2 y en sus videos de Stream; se incorporarán en una versión posterior del video.
 
 
 # Conclusiones y recomendaciones
@@ -5879,9 +5909,9 @@ El video presenta Talki a estudiantes que necesitan practicar exposiciones, entr
 
 **Frente a los supuestos de usuario.** Se confirmó que la práctica funciona desde el navegador de una laptop con micrófono, en sesiones cortas, y que el feedback puede entregarse en minutos sin intervención de un docente. Los supuestos de negocio (precio de la suscripción, canal de adquisición, NPS, retención y adopción institucional) no se pusieron a prueba en este ciclo: requieren un piloto con usuarios reales y una etapa comercial.
 
-**Frente a las hipótesis H1 a H6 y los criterios de éxito.** Ninguna hipótesis se midió todavía. Las entrevistas de validación (7.3) no se realizaron en este ciclo, por lo que no hay datos de adopción (BG-01), utilidad percibida (BG-04), frecuencia de práctica ni retención. Lo que sí quedó demostrado es la viabilidad técnica que cada hipótesis necesita: el recorrido completo de registro, consentimiento, práctica, análisis, reporte y progreso funciona en el ambiente publicado; la evaluación no se duplica ante reintentos; una práctica sin palabras no recibe un puntaje inventado; y cada estudiante solo accede a sus propios datos, con la identidad tomada del token en todos los servicios (SB2-04).
+**Frente a las hipótesis H1 a H6 y los criterios de éxito.** Ninguna hipótesis se midió con una muestra suficiente. Las dos entrevistas de validación (7.3), una por segmento, dan señales y no tasas: ambos participantes entendieron la propuesta y el feedback sin ayuda, y el coach fue lo más valorado, lo que apoya la utilidad percibida (BG-04). Ninguno preparó una práctica sin ayuda en tres minutos (QAS-USA-01: 0 de 2), por un error de ingreso y una navegación poco clara que se corrigieron el mismo día. No hay datos de adopción (BG-01), frecuencia de práctica ni retención. Lo que sí quedó demostrado es la viabilidad técnica que cada hipótesis necesita: el recorrido completo de registro, consentimiento, práctica, análisis, reporte y progreso funciona en el ambiente publicado; la evaluación no se duplica ante reintentos; una práctica sin palabras no recibe un puntaje inventado; y cada estudiante solo accede a sus propios datos, con la identidad tomada del token en todos los servicios (SB2-04).
 
-**Sobre el proceso.** ADD y DDD permitieron pasar de las necesidades de los dos segmentos a diez bounded contexts y ocho servicios con contratos y pruebas. La revisión cruzada de cada PR, incluida la revisión automática, encontró defectos reales antes de desplegar, como una ruta codificada que se saltaba la validación del token. La principal deuda del equipo fue concentrar la implementación en pocos integrantes y postergar la validación con usuarios.
+**Sobre el proceso.** ADD y DDD permitieron pasar de las necesidades de los dos segmentos a diez bounded contexts y ocho servicios con contratos y pruebas. La revisión cruzada de cada PR, incluida la revisión automática, encontró defectos reales antes de desplegar, como una ruta codificada que se saltaba la validación del token. La principal deuda del equipo fue concentrar la implementación en pocos integrantes y dejar la validación con usuarios para el último día del ciclo, con una sola entrevista por segmento.
 
 ### Cómo aportan las tecnologías emergentes a la solución
 
