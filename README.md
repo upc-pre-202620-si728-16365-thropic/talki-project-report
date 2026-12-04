@@ -116,20 +116,24 @@
 | 1.49 | 30/10/2026 | Oroncoy Almeyda, Alejandro Daniel | Calendario del Sprint 1 acordado del 26/10 al 08/11; división del trabajo en voz del equipo y responsabilidades futuras explícitas. Planning incluido dentro de las 20 h por integrante; entrevistas y videos conservados como diferidos. |
 | 1.50 | 30/10/2026 | Oroncoy Almeyda, Alejandro Daniel | Desarrollo de 7.2.1.3: historial actual con rama/fechas/archivos, matriz de trazabilidad de ocho PBIs y 24 tareas, código base, artefactos y cierre requerido. Inventario de repositorios accesibles; implementación nueva, videos y entrevistas conservados como pendientes. |
 | 1.51 | 30/10/2026 | Oroncoy Almeyda, Alejandro Daniel | Reparto operativo del trabajo por integrante: 24 tareas con acciones futuras, repositorios base, entregables, secciones del README, dependencias y revisión. Se conservan 74 h inmediatas y 6 h de validación diferida. |
-| 1.53 | 03/11/2026 | Tumi Oliden, Manuel Ignacio | Evidencia de SB1-04 y SB1-05-A en 7.2.1.4 a 7.2.1.6: pruebas de integración y BDD con RabbitMQ real, recorrido local de análisis a progreso, contrato de `GET /v1/reports/{sessionId}`, defectos corregidos y límites. Pendiente de revisión. |
-| 1.54 | 08/11/2026 | Tumi Oliden, Manuel Ignacio | Actualización de commits y evidencia tras la verificación final de SB1-04 y SB1-05-A, y enlace de los PR de análisis y progreso en 7.2.1.8. |
-| 1.55 | 14/11/2026 | Oroncoy Almeyda, Alejandro Daniel | Cierre del Sprint 1 para TB2: despliegue de los ocho servicios en Railway y del cliente en Vercel (7.1.4 y 7.2.1.7), prueba de persistencia, recorrido integrado y capturas en el ambiente desplegado (7.2.1.5 y 7.2.1.6), resultados de 217 pruebas de sesiones, identidad y notificaciones (7.2.1.4), desarrollo de los integrantes con PR y commits (7.2.1.3 y 7.2.1.8), estado de las 24 tareas, Student Outcome, conclusiones sobre tecnologías emergentes y bibliografía. |
-| 1.56 | 14/11/2026 | Oroncoy Almeyda, Alejandro Daniel | Voz real con Gemini Live en el ambiente desplegado: clave en live-coach-service, token efímero y respuesta de audio (7.2.1.5 y 7.2.1.7); SB1-03-B cerrada; conclusiones y recomendaciones actualizadas. |
-| 1.57 | 14/11/2026 | Oroncoy Almeyda, Alejandro Daniel; Chi Cruzatt, Kevin Jorge | Crédito del despliegue del Sprint 1 a Kevin, que lo realizó en pareja con Alejandro: 7.2.1.8, estado de SB1-07-A y SB1-07-B, Student Outcome e informe de participación TB2. |
-| 1.58 | 14/11/2026 | Oroncoy Almeyda, Alejandro Daniel | Publicación del Video About-the-Product en YouTube (no listado, 1:11) y actualización de 7.4 con enlace, fotograma, estructura, producción y pendientes (opiniones de segmentos, Stream y landing). |
-| 1.59 | 14/11/2026 | Oroncoy Almeyda, Alejandro Daniel | Video About-the-Product en Microsoft Stream (cuentas UPC) e incrustado en la nueva landing pública de talki-tb2.vercel.app; 7.4 actualizado con los tres canales. |
-| 1.60 | 14/11/2026 | Oroncoy Almeyda, Alejandro Daniel | Video de navegación del producto (7.2.1.5) publicado en YouTube y Microsoft Stream: recorrido real en el ambiente desplegado, intervalos, condiciones de la grabación y fotograma. |
-| 1.61 | 14/11/2026 | Oroncoy Almeyda, Alejandro Daniel | Entrevistas de validación (7.3 y SB1-08-A) movidas al Sprint 2. |
-| 1.62 | 14/11/2026 | Oroncoy Almeyda, Alejandro Daniel | Enlace al video de exposición del TB2 en Microsoft Stream en el anexo Videos de Exposiciones. |
-| 1.63 | 29/11/2026 | Oroncoy Almeyda, Alejandro Daniel | Inicio del TF: plan de la entrega final contra el enunciado y lo indicado en clase (docs/tf), estructura de 7.2.2 Sprint 2 con planning y backlog propuestos, y borrador del párrafo sobre automatización con n8n pedido por la coordinación del curso. |
-| 1.64 | 29/11/2026 | Oroncoy Almeyda, Alejandro Daniel | SB2-04 en 7.2.2.2, 7.2.2.4 y 7.2.2.6: reportes, progreso y rachas toman al estudiante del JWT; resultados de las suites antes y después, escenario BDD nuevo y endpoints documentados con `bearerAuth`. PR abiertos en análisis (#8), engagement (#5) y frontend (#3); despliegue pendiente. |
-| 1.65 | 29/11/2026 | Oroncoy Almeyda, Alejandro Daniel | SB2-04 desplegado en Railway: `JWT_SECRET` por referencia en scoring, progress y gamification, despliegue desde `main` y verificación de 401 y OpenAPI en el ambiente (7.2.2.7). SB2-04-A en Done; SB2-04-B espera la publicación del cliente en Vercel. |
-| 1.66 | 04/12/2026 | Oroncoy Almeyda, Alejandro Daniel | Versión final del TF: apartado obligatorio de 4.1.1 con el papel de la IA y la nube y el uso hipotético de n8n (lineamientos del 01/12/2026); Conclusiones y Recomendaciones contrastadas con Problem Statements, supuestos e hipótesis, con hoja de ruta; estado final del Sprint 2 y de las entrevistas de validación; carátula de diciembre. |
+| 1.52 | 02/11/2026 | Oroncoy Almeyda, Alejandro Daniel | Repositorios de implementación en la organización 202620: actualización de las fuentes de trabajo, el arranque local y el inventario. |
+| 1.53 | 03/11/2026 | Rivera Sosa, Eduardo Gael | Evidencia del cliente web en 7.2.1.5: alcance de las capturas, condiciones de ejecución, capturas web y móvil de inicio de sesión y registro sobre el commit d63e889 del frontend, redirecciones observadas y script para reproducirlas. |
+| 1.54 | 03/11/2026 | Tumi Oliden, Manuel Ignacio | Evidencia de SB1-04 y SB1-05-A en 7.2.1.4 a 7.2.1.6: pruebas de integración y BDD con RabbitMQ real, recorrido local de análisis a progreso, contrato de `GET /v1/reports/{sessionId}`, defectos corregidos y límites. |
+| 1.55 | 08/11/2026 | Tumi Oliden, Manuel Ignacio | Actualización de commits y evidencia tras la verificación final de SB1-04 y SB1-05-A, y enlace de los PR de análisis y progreso en 7.2.1.8. |
+| 1.56 | 14/11/2026 | Lang Nassi, Werner Khalil | Evidencia de las suites de pruebas por servicio en 7.2.1.4: resultados y capturas de los ocho servicios (identity, session, live-coach, filler-detection, scoring, progress, gamification y notification). |
+| 1.57 | 14/11/2026 | Oroncoy Almeyda, Alejandro Daniel | Cierre del Sprint 1 para TB2: despliegue de los ocho servicios en Railway y del cliente en Vercel (7.1.4 y 7.2.1.7), prueba de persistencia, recorrido integrado y capturas en el ambiente desplegado (7.2.1.5 y 7.2.1.6), resultados de 217 pruebas de sesiones, identidad y notificaciones (7.2.1.4), desarrollo de los integrantes con PR y commits (7.2.1.3 y 7.2.1.8), estado de las 24 tareas, Student Outcome, conclusiones sobre tecnologías emergentes y bibliografía. |
+| 1.58 | 14/11/2026 | Oroncoy Almeyda, Alejandro Daniel | Voz real con Gemini Live en el ambiente desplegado: clave en live-coach-service, token efímero y respuesta de audio (7.2.1.5 y 7.2.1.7); SB1-03-B cerrada; conclusiones y recomendaciones actualizadas. |
+| 1.59 | 14/11/2026 | Oroncoy Almeyda, Alejandro Daniel; Chi Cruzatt, Kevin Jorge | Crédito del despliegue del Sprint 1 a Kevin, que lo realizó en pareja con Alejandro: 7.2.1.8, estado de SB1-07-A y SB1-07-B, Student Outcome e informe de participación TB2. |
+| 1.60 | 14/11/2026 | Oroncoy Almeyda, Alejandro Daniel | Publicación del Video About-the-Product en YouTube (no listado, 1:11) y actualización de 7.4 con enlace, fotograma, estructura, producción y pendientes (opiniones de segmentos, Stream y landing). |
+| 1.61 | 14/11/2026 | Oroncoy Almeyda, Alejandro Daniel | Video About-the-Product en Microsoft Stream (cuentas UPC) e incrustado en la nueva landing pública de talki-tb2.vercel.app; 7.4 actualizado con los tres canales. |
+| 1.62 | 14/11/2026 | Oroncoy Almeyda, Alejandro Daniel | Video de navegación del producto (7.2.1.5) publicado en YouTube y Microsoft Stream: recorrido real en el ambiente desplegado, intervalos, condiciones de la grabación y fotograma. |
+| 1.63 | 14/11/2026 | Oroncoy Almeyda, Alejandro Daniel | Entrevistas de validación (7.3 y SB1-08-A) movidas al Sprint 2. |
+| 1.64 | 14/11/2026 | Oroncoy Almeyda, Alejandro Daniel | Enlace al video de exposición del TB2 en Microsoft Stream en el anexo Videos de Exposiciones. |
+| 1.65 | 29/11/2026 | Oroncoy Almeyda, Alejandro Daniel | Inicio del TF: plan de la entrega final contra el enunciado y lo indicado en clase (docs/tf), estructura de 7.2.2 Sprint 2 con planning y backlog propuestos, y borrador del párrafo sobre automatización con n8n pedido por la coordinación del curso. |
+| 1.66 | 29/11/2026 | Oroncoy Almeyda, Alejandro Daniel | SB2-04 en 7.2.2.2, 7.2.2.4 y 7.2.2.6: reportes, progreso y rachas toman al estudiante del JWT; resultados de las suites antes y después, escenario BDD nuevo y endpoints documentados con `bearerAuth`. PR abiertos en análisis (#8), engagement (#5) y frontend (#3); despliegue pendiente. |
+| 1.67 | 29/11/2026 | Oroncoy Almeyda, Alejandro Daniel | SB2-04 desplegado en Railway: `JWT_SECRET` por referencia en scoring, progress y gamification, despliegue desde `main` y verificación de 401 y OpenAPI en el ambiente (7.2.2.7). SB2-04-A en Done; SB2-04-B espera la publicación del cliente en Vercel. |
+| 1.68 | 04/12/2026 | Oroncoy Almeyda, Alejandro Daniel | Versión final del TF: apartado obligatorio de 4.1.1 con el papel de la IA y la nube y el uso hipotético de n8n (lineamientos del 01/12/2026); Conclusiones y Recomendaciones contrastadas con Problem Statements, supuestos e hipótesis, con hoja de ruta; estado final del Sprint 2 y de las entrevistas de validación; carátula de diciembre. |
+| 1.69 | 04/12/2026 | Oroncoy Almeyda, Alejandro Daniel | Atención del feedback del TB2: registro de versiones con la versión 1.52 recuperada y los aportes de Rivera Sosa (1.53) y Lang Nassi (1.56) que constan en el historial de GitHub; retiro de notas de revisión y del enlace caído del cliente anterior; mock-ups web propios en 6.4.3 en lugar de capturas del cliente; 6.5 con captura, enlace publicado y video en Microsoft Stream por aplicación, y prototipo accesible desde el navegador. |
 
 # Project Report Collaboration Insights
 
@@ -4193,7 +4197,7 @@ La landing también permite iniciar una consulta y acceder a privacidad y térmi
 
 ### 6.4.3. Applications Mock-ups
 
-Los mock-ups desarrollan la jerarquía visual, los controles y la presentación de los estados de cada pantalla. Las vistas de acceso, inicio, Coach, grabación, reporte e historial muestran capturas de referencia del cliente web; no representan por sí solas todos los controles y estados ampliados del TP; las pantallas complementarias y las adaptaciones móviles son propuestas de diseño. La [landing pública](#632-landing-page-mock-up) se presenta en la sección 6.3.2. El alcance de los datos y las interacciones de ejemplo se describe en 6.5.
+Los mock-ups desarrollan la jerarquía visual, los controles y la presentación de los estados de cada pantalla. Todas las vistas, web y móviles, son propuestas de diseño elaboradas por el equipo con el prototipo de 6.5; ninguna es una captura del cliente implementado. Las capturas del cliente desplegado se presentan como evidencia de ejecución en 7.2.1.5. La [landing pública](#632-landing-page-mock-up) se presenta en la sección 6.3.2. El alcance de los datos y las interacciones de ejemplo se describe en 6.5.
 
 **Diseños completos:** [Galería de mock-ups de Talki](https://upc-pre-202620-si728-16365-thropic.github.io/talki-project-report/), organizada por pantalla, vista web/móvil y estados de interacción.
 
@@ -4211,11 +4215,11 @@ La propuesta visual distingue los campos del formulario y destaca la acción de 
 
 #### A02: Acceso
 
-La captura web concentra la atención en el acceso a Talki. En la propuesta móvil, el botón principal se diferencia de los enlaces de recuperación y registro mediante su color y posición.
+La propuesta web concentra la atención en el acceso a Talki con un formulario centrado y un mensaje de bienvenida. En la versión móvil, el botón principal se diferencia de los enlaces de recuperación y registro mediante su color y posición.
 
 **Mock-up de acceso (web)**
 
-<img src="assets/reused-202601/frontend/01-login.png" alt="Mock-up de acceso: web" width="900">
+<img src="assets/ux/mockups/web-login.png" alt="Mock-up de acceso: web" width="900">
 
 **Mock-up de acceso (móvil)**
 
@@ -4251,7 +4255,7 @@ La vista web muestra métricas, rachas y estado de servicios mediante bloques di
 
 **Mock-up de inicio (web)**
 
-<img src="assets/reused-202601/frontend/02-dashboard.png" alt="Mock-up de inicio: web" width="900">
+<img src="assets/ux/mockups/web-dashboard.png" alt="Mock-up de inicio: web" width="900">
 
 **Mock-up de inicio (móvil)**
 
@@ -4259,11 +4263,11 @@ La vista web muestra métricas, rachas y estado de servicios mediante bloques di
 
 #### S01: Configuración y material
 
-La captura de Coach presenta los modos y las opciones de preparación del ensayo. La propuesta móvil distingue las selecciones y el material contextual mediante bloques de formulario, con una acción principal para continuar.
+La propuesta web presenta los cuatro modos de práctica, el título, la meta, la duración y el material de contexto en un solo formulario por pasos. La versión móvil distingue las selecciones y el material contextual mediante bloques de formulario, con una acción principal para continuar.
 
 **Mock-up de configuración y material (web)**
 
-<img src="assets/reused-202601/frontend/03-coach.png" alt="Mock-up de configuración y material: web" width="900">
+<img src="assets/ux/mockups/web-setup.png" alt="Mock-up de configuración y material: web" width="900">
 
 **Mock-up de configuración y material (móvil)**
 
@@ -4287,7 +4291,7 @@ La vista web presenta la grabación y la transcripción de la sesión. En móvil
 
 **Mock-up de práctica en vivo (web)**
 
-<img src="assets/reused-202601/frontend/08-session-recording.png" alt="Mock-up de práctica en vivo: web" width="900">
+<img src="assets/ux/mockups/web-live.png" alt="Mock-up de práctica en vivo: web" width="900">
 
 **Mock-up de práctica en vivo (móvil)**
 
@@ -4311,7 +4315,7 @@ La puntuación resume el desempeño y las dimensiones permiten consultar sus com
 
 **Mock-up de reporte y evidencia (web)**
 
-<img src="assets/reused-202601/frontend/09-session-ai-feedback.png" alt="Mock-up de reporte y evidencia: web" width="900">
+<img src="assets/ux/mockups/web-report.png" alt="Mock-up de reporte y evidencia: web" width="900">
 
 **Mock-up de reporte y evidencia (móvil)**
 
@@ -4323,7 +4327,7 @@ Las sesiones se presentan mediante filas con título, datos de la práctica y ac
 
 **Mock-up de historial y búsqueda (web)**
 
-<img src="assets/reused-202601/frontend/04-sessions.png" alt="Mock-up de historial y búsqueda: web" width="900">
+<img src="assets/ux/mockups/web-history.png" alt="Mock-up de historial y búsqueda: web" width="900">
 
 **Mock-up de historial y búsqueda (móvil)**
 
@@ -4388,12 +4392,6 @@ El control de contacto opcional se acompaña de una explicación breve. Los mens
 **Mock-up de preferencias de contacto (móvil)**
 
 <img src="assets/ux/mockups/mobile-preferences.png" alt="Mock-up de preferencias de contacto: móvil" width="320">
-
-#### Detalle del feedback de Coach
-
-El feedback de Coach presenta el resumen del ensayo, las muletillas detectadas y las observaciones sobre ritmo y fluidez.
-
-<img src="assets/reused-202601/frontend/07-coach-ai-feedback.png" alt="Feedback de Coach de Talki con resumen y observaciones" width="900">
 
 #### Estados críticos de interacción
 
@@ -4495,11 +4493,29 @@ El mensaje confirma que la sesión ya no puede consultarse e informa que la elim
 
 ## 6.5. Applications Prototyping
 
-**Prototipo web y móvil de Talki.** El prototipo de diseño permite recorrer preparación, práctica, análisis, historial, comparación, plan y privacidad en ambos tamaños de pantalla. El [cliente web de Talki](https://talki-frontend.vercel.app) se conserva como referencia de pantallas; su enlace no acredita que estén disponibles los servicios de esta arquitectura objetivo.
+**Prototipo web y móvil de Talki.** El prototipo de diseño permite recorrer preparación, práctica, análisis, historial, comparación, plan y privacidad en ambos tamaños de pantalla. Se abre en el navegador, sin descargar archivos, y cada aplicación cuenta con su captura y con el video del recorrido en Microsoft Stream.
+
+| Aplicación | Enlace publicado | Video en Microsoft Stream |
+| --- | --- | --- |
+| Landing Page | [talki-tb2.vercel.app](https://talki-tb2.vercel.app) | [TF_1ASI0728_Talki_Demo_Navegacion](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202313397_upc_edu_pe/IQBjEpc1C6K0Sp3ILq8NxL7DAY_OKcwrXbxlq1oTmSQov9s), 0:00–0:28 |
+| Web Application (web y móvil) | [talki-tb2.vercel.app](https://talki-tb2.vercel.app), tras iniciar sesión | [TF_1ASI0728_Talki_Demo_Navegacion](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202313397_upc_edu_pe/IQBjEpc1C6K0Sp3ILq8NxL7DAY_OKcwrXbxlq1oTmSQov9s), 0:28–2:57 |
+| Prototipo de diseño | [Prototipo de Talki en GitHub Pages](https://upc-pre-202620-si728-16365-thropic.github.io/talki-project-report/assets/ux/prototype/) | El mismo recorrido del video aplica a las pantallas propuestas en 6.4.3. |
+
+**Landing Page (captura del sitio publicado)**
+
+<img src="assets/evidence/tf/prototyping/web-landing-desplegada.png" alt="Landing de Talki publicada en talki-tb2.vercel.app" width="900">
+
+**Web Application (captura del cliente publicado)**
+
+<img src="assets/evidence/tb2/deploy/screenshots/web-dashboard.png" alt="Dashboard del cliente web de Talki publicado" width="900">
+
+**Prototipo de diseño (captura)**
+
+<img src="assets/ux/mockups/web-setup.png" alt="Prototipo de diseño de Talki: preparar la práctica" width="900">
 
 **Acceso al prototipo de diseño.**
 
-El [prototipo de diseño](assets/ux/prototype/index.html) permite explorar las propuestas de consentimiento, recuperación, análisis, comparación, plan de práctica y control de datos. El recorrido predeterminado es interactivo en escritorio y móvil. La variante `?reference=1` conserva las capturas del cliente para comparación visual; esas capturas son estáticas y se distinguen del recorrido demostrable. Para recorrerlo, se debe abrir el HTML en un navegador siguiendo las [instrucciones de ejecución](assets/ux/prototype/README.md).
+El [prototipo de diseño](https://upc-pre-202620-si728-16365-thropic.github.io/talki-project-report/assets/ux/prototype/) permite explorar las propuestas de consentimiento, recuperación, análisis, comparación, plan de práctica y control de datos. El recorrido predeterminado es interactivo en escritorio y móvil. La variante `?reference=1` conserva las capturas del cliente para comparación visual; esas capturas son estáticas y se distinguen del recorrido demostrable. Se recorre desde el navegador con el enlace anterior; las [instrucciones de ejecución](assets/ux/prototype/README.md) explican además cómo abrirlo de forma local.
 
 | Recorrido de demostración | Acciones disponibles |
 | --- | --- |
@@ -5615,13 +5631,13 @@ El Sprint 2 cierra la versión final de Talki para el TF. Parte de lo que quedó
 | Sprint # | Sprint 2 |
 | --- | --- |
 | **Sprint Planning Background** | |
-| Date | Por confirmar (propuesta: lunes 30/11/2026). |
-| Time | Por confirmar (propuesta: después de la clase de las 16:00). |
-| Location | Por confirmar (propuesta: Google Meet). |
+| Date | [COMPLETAR: dd/mm/2026] |
+| Time | [COMPLETAR: hh:mm–hh:mm] |
+| Location | [COMPLETAR: Google Meet o lugar] |
 | Prepared By | Oroncoy Almeyda, Alejandro Daniel |
-| Attendees (to planning meeting) | Por registrar con la asistencia real. |
+| Attendees (to planning meeting) | [COMPLETAR: integrantes presentes] |
 | Sprint 1 Review Summary | Primera versión desplegada: ocho servicios en Railway con PostgreSQL y RabbitMQ, y el cliente en Vercel. Se verificó el recorrido completo (registro, consentimiento, práctica, cierre, análisis, reporte y progreso), la autorización por propietario y la persistencia tras volver a desplegar. Las suites de sesiones, identidad y notificaciones suman 217 pruebas sin fallos, y análisis y progreso tienen aceptación BDD con RabbitMQ real. Gemini Live respondió en audio desde el ambiente publicado. De 24 tareas: 14 hechas, 1 parcial (racha de gamificación en 0), 7 sin commit verificable (SB1-01-B, SB1-01-C, SB1-02-C, SB1-03-D, SB1-06-A, SB1-06-B, SB1-06-C) y 2 por hacer (entrevistas de validación y heurísticas). |
-| Sprint 1 Retrospective Summary | Por completar con las opiniones de los integrantes en el planning. |
+| Sprint 1 Retrospective Summary | [COMPLETAR: qué funcionó, qué no y qué cambia el equipo en el Sprint 2] |
 | **Sprint Goal & User Stories** | |
 | Sprint 2 Goal | Propuesta: cerrar la versión final de Talki cumpliendo términos, i18n y accesibilidad, corregir los pendientes del Sprint 1 y validar el producto desplegado con ambos segmentos. Métrica: 8 PBIs en Done con evidencia y al menos 3 entrevistas de validación por segmento registradas. |
 | Sprint 2 Velocity | Propuesta: 26 SP (46 h) en la ventana del 30/11 al 03/12. Confirmar con la capacidad real de cada integrante. |
@@ -5639,7 +5655,7 @@ El objetivo del sprint es dejar la versión final desplegada y validada. El tabl
 | US09 | Crear una sesión | SB2-02-B | i18n y ARIA de la aplicación web | Textos en en_US y es_419; etiquetas ARIA en controles de práctica, formularios y estados. | 4 | Chi Cruzatt, Kevin Jorge | To-do |
 | TS01 | API de sesiones | SB2-03-A | Mensajes de los servicios según `Accept-Language` | Errores y mensajes en inglés por defecto y en es_419 cuando se solicite. | 5 | Chi Cruzatt, Kevin Jorge | To-do |
 | US20 | Consultar historial | SB2-04-A | Identidad desde el token en reportes y progreso | Los servicios toman el usuario del JWT y dejan de aceptar un `userId` enviado por el cliente. | 3 | Oroncoy Almeyda, Alejandro Daniel | Done |
-| US21 | Ver progreso | SB2-04-B | Adaptar el cliente | El cliente deja de enviar `userId` en las consultas de reporte y progreso. | 2 | Oroncoy Almeyda, Alejandro Daniel | To-Review |
+| US21 | Ver progreso | SB2-04-B | Adaptar el cliente | El cliente deja de enviar `userId` en las consultas de reporte y progreso. | 2 | Oroncoy Almeyda, Alejandro Daniel | Done |
 | US35 | Mantener rachas y logros | SB2-05-A | Corregir el cálculo de la racha | La racha aumenta una vez por día con sesión válida. | 3 | Lang Nassi, Werner Khalil | To-do |
 | US35 | Mantener rachas y logros | SB2-05-B | Probar idempotencia de la racha | Un evento repetido no incrementa la racha otra vez. | 2 | Lang Nassi, Werner Khalil | To-do |
 | TS05 | API de progreso | SB2-06-A | Pruebas de los cambios del sprint | Unitarias y BDD para SB2-03, SB2-04 y SB2-05. | 3 | Tumi Oliden, Manuel Ignacio | To-do |
@@ -5652,7 +5668,14 @@ El objetivo del sprint es dejar la versión final desplegada y validada. El tabl
 
 #### 7.2.2.3. Development Evidence for Sprint Review
 
-Pendiente: tabla de commits por repositorio (Repository, Branch, Commit Id, Commit Message, Commit Message Body, Committed on) al cerrar las tareas.
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (DD/MM/YYYY) |
+| --- | --- | --- | --- | --- | --- |
+| talki-analysis-services | main | de0e334 | feat(sb2-04): tomar al propietario del reporte desde el JWT | scoring-service valida el JWT y consulta el reporte con el usuario del token. | 29/11/2026 |
+| talki-analysis-services | main | 6ce9024 | fix(sb2-04): exigir token salvo en rutas públicas | Lista de rutas públicas en lugar de prefijos protegidos; una ruta codificada pide token. | 29/11/2026 |
+| talki-engagement-services | main | 512f4fa | feat(sb2-04): progreso y rachas del estudiante del JWT | progress-service y gamification-service toman al usuario del token; nuevo `/streaks/me`. | 29/11/2026 |
+| talki-engagement-services | main | b4a1678 | fix(sb2-04): una ruta codificada no se salta el filtro JWT | Corrección del hallazgo de la revisión de Codex. | 29/11/2026 |
+| talki-frontend | main | f0c37d6 | feat(sb2-04): pedir progreso y racha sin declarar userId | El cliente deja de enviar `userId` y usa `/streaks/me`. | 29/11/2026 |
+| [COMPLETAR: repositorio] | [COMPLETAR: rama] | [COMPLETAR: id] | [COMPLETAR: mensaje] | [COMPLETAR: descripción] | [COMPLETAR: fecha] |
 
 #### 7.2.2.4. Testing Suite Evidence for Sprint Review
 
@@ -5730,7 +5753,7 @@ Pendiente: analíticos de colaboración y commits de cada integrante en el Sprin
 
 ## 7.3. Validation Interviews
 
-**Las entrevistas de validación no se realizaron en este ciclo.** El protocolo queda preparado para el piloto (ver Recomendaciones).
+**Estado:** las entrevistas se aplican sobre la versión publicada en talki-tb2.vercel.app. Entrevistas realizadas: [COMPLETAR: número] de 6 previstas ([COMPLETAR: n] del segmento de ciclos 1 a 5 y [COMPLETAR: n] del segmento de ciclos 6 a 10).
 
 ### 7.3.1. Diseño de entrevistas
 
@@ -5755,36 +5778,53 @@ QAS-USA-01 propone que al menos el 90 % prepare una sesión válida en tres minu
 
 ### 7.3.2. Registro de entrevistas
 
-**Estado: movidas al Sprint 2 (revisado el 14/11/2026).** Las sesiones de validación no se realizaron durante el Sprint 1; el producto ya está desplegado (7.2.1.7), por lo que pueden aplicarse sobre la versión publicada. No se dispone de evidencia de sesiones de validación en esta revisión. Se deja preparado el registro mínimo de seis participantes, sin asignar identidades o respuestas ficticias. Los videos de validación permanecen pendientes por acuerdo del equipo.
+Las sesiones se aplican sobre la versión publicada (7.2.1.7). Cada fila se completa solo con datos autorizados por el participante y tomados de la grabación.
 
-| Registro | Segmento previsto | Identidad, edad, distrito y fecha | Dispositivo / versión | Stream, inicio y duración | Resumen y tareas |
+| Registro | Segmento | Nombre, edad, distrito y fecha | Dispositivo / versión | Stream, inicio y duración | Resumen y tareas |
 | --- | --- | --- | --- | --- | --- |
-| VAL-01 | Ciclos iniciales | Por registrar con autorización. | Por registrar. | Pendiente. | Pendiente de sesión. |
-| VAL-02 | Ciclos iniciales | Por registrar con autorización. | Por registrar. | Pendiente. | Pendiente de sesión. |
-| VAL-03 | Ciclos iniciales | Por registrar con autorización. | Por registrar. | Pendiente. | Pendiente de sesión. |
-| VAL-04 | Ciclos superiores | Por registrar con autorización. | Por registrar. | Pendiente. | Pendiente de sesión. |
-| VAL-05 | Ciclos superiores | Por registrar con autorización. | Por registrar. | Pendiente. | Pendiente de sesión. |
-| VAL-06 | Ciclos superiores | Por registrar con autorización. | Por registrar. | Pendiente. | Pendiente de sesión. |
+| VAL-01 | [COMPLETAR: ciclos 1 a 5 o 6 a 10] | [COMPLETAR: nombre autorizado], [COMPLETAR: edad] años, [COMPLETAR: distrito], [COMPLETAR: dd/mm/2026] | [COMPLETAR: laptop o celular, navegador] · talki-tb2.vercel.app | [COMPLETAR: enlace de Stream], [COMPLETAR: mm:ss], [COMPLETAR: duración] | [COMPLETAR: tareas completadas sin ayuda y dificultad principal] |
+| VAL-02 | [COMPLETAR: segmento] | [COMPLETAR: nombre, edad, distrito y fecha] | [COMPLETAR: dispositivo] | [COMPLETAR: enlace, inicio y duración] | [COMPLETAR: resumen] |
+| VAL-03 | [COMPLETAR: segmento] | [COMPLETAR: nombre, edad, distrito y fecha] | [COMPLETAR: dispositivo] | [COMPLETAR: enlace, inicio y duración] | [COMPLETAR: resumen] |
+| VAL-04 | [COMPLETAR: segmento] | [COMPLETAR: nombre, edad, distrito y fecha] | [COMPLETAR: dispositivo] | [COMPLETAR: enlace, inicio y duración] | [COMPLETAR: resumen] |
+| VAL-05 | [COMPLETAR: segmento] | [COMPLETAR: nombre, edad, distrito y fecha] | [COMPLETAR: dispositivo] | [COMPLETAR: enlace, inicio y duración] | [COMPLETAR: resumen] |
+| VAL-06 | [COMPLETAR: segmento] | [COMPLETAR: nombre, edad, distrito y fecha] | [COMPLETAR: dispositivo] | [COMPLETAR: enlace, inicio y duración] | [COMPLETAR: resumen] |
+
+**VAL-01: detalle de la sesión**
+
+| Tarea | Resultado (sin ayuda / con ayuda / no completada) | Tiempo | Observación |
+| --- | --- | --- | --- |
+| V01 Propuesta | [COMPLETAR] | [COMPLETAR: mm:ss] | [COMPLETAR: qué entendió de la landing] |
+| V02 Preparación | [COMPLETAR] | [COMPLETAR: mm:ss] | [COMPLETAR: errores, permisos y consentimiento] |
+| V03 Práctica | [COMPLETAR] | [COMPLETAR: mm:ss] | [COMPLETAR: estado de la práctica y cierre] |
+| V04 Feedback | [COMPLETAR] | [COMPLETAR: mm:ss] | [COMPLETAR: cómo interpretó el puntaje y qué mejoraría] |
+| V05 Continuidad | [COMPLETAR] | [COMPLETAR: mm:ss] | [COMPLETAR: historial y progreso] |
+| V06 Privacidad | [COMPLETAR] | [COMPLETAR: mm:ss] | [COMPLETAR: exportación y eliminación] |
+
+**Cita del participante (con permiso):** «[COMPLETAR: cita textual tomada de la grabación]» ([COMPLETAR: intervalo mm:ss–mm:ss]).
+
+**Síntesis:** [COMPLETAR: qué confirmó la sesión, qué fue confuso y qué cambio se propone].
+
+**QAS-USA-01:** [COMPLETAR: n] de [COMPLETAR: n] participantes prepararon una sesión válida en tres minutos o menos sin ayuda ([COMPLETAR: %]).
 
 Por cada entrevista se incorporará captura enlazada al video, datos autorizados, segmento, fecha e intervalo de reproducción; tareas completadas, ayuda ofrecida, observaciones y síntesis interpretativa. Se consolidará un MP4 con títulos por participante, publicado en el canal Stream indicado por el docente. La edición prevista por entrevista es de tres a cinco minutos, según el Anexo C del enunciado.
 
 ### 7.3.3. Evaluaciones según heurísticas
 
-Se evaluarán usabilidad, arquitectura de información y diseño inclusivo usando el formato del Anexo D del enunciado. El registro separará evidencia observada, interpretación, severidad, recomendación y decisión. La siguiente matriz define qué observar; sus campos de resultados permanecen pendientes hasta realizar las sesiones.
+Se evaluarán usabilidad, arquitectura de información y diseño inclusivo usando el formato del Anexo D del enunciado. El registro separará evidencia observada, interpretación, severidad, recomendación y decisión. La siguiente matriz define qué observar y registra el resultado de las sesiones.
 
 | Dimensión | Criterio y situación a observar | Evidencia requerida | Resultado |
 | --- | --- | --- | --- |
-| Usabilidad | Visibilidad de preparación, escucha, pausa, análisis y finalización. | Tarea V02–V04, pantalla e intervalo; errores y explicación del participante. | Por evaluar. |
-| Usabilidad | Control, cancelación, recuperación de permiso denegado o desconexión. | Ruta intentada, ayuda requerida y recuperación conseguida. | Por evaluar. |
-| Usabilidad | Correspondencia de feedback con evidencia y claridad de mensajes. | Interpretación de puntuación y recomendación sin inducir respuestas. | Por evaluar. |
-| Arquitectura de información | Etiquetas y agrupación de práctica, historial, progreso y privacidad. | Búsqueda inicial y ruta seguida en V05–V06. | Por evaluar. |
-| Arquitectura de información | Encontrabilidad y orientación dentro del recorrido. | Retrocesos, elección de navegación, filtros y elementos no encontrados. | Por evaluar. |
-| Diseño inclusivo | Legibilidad, contraste, foco visible, teclado y orden de lectura. | Dispositivo, método de entrada, captura y barrera concreta. | Por evaluar. |
-| Diseño inclusivo | Alternativas a audio/color y comprensión de consentimiento y eliminación. | Interpretación, recurso alternativo disponible y dificultad observada. | Por evaluar. |
+| Usabilidad | Visibilidad de preparación, escucha, pausa, análisis y finalización. | Tarea V02–V04, pantalla e intervalo; errores y explicación del participante. | [COMPLETAR: hallazgo, participante/tarea y severidad 0–4] |
+| Usabilidad | Control, cancelación, recuperación de permiso denegado o desconexión. | Ruta intentada, ayuda requerida y recuperación conseguida. | [COMPLETAR: hallazgo, participante/tarea y severidad 0–4] |
+| Usabilidad | Correspondencia de feedback con evidencia y claridad de mensajes. | Interpretación de puntuación y recomendación sin inducir respuestas. | [COMPLETAR: hallazgo, participante/tarea y severidad 0–4] |
+| Arquitectura de información | Etiquetas y agrupación de práctica, historial, progreso y privacidad. | Búsqueda inicial y ruta seguida en V05–V06. | [COMPLETAR: hallazgo, participante/tarea y severidad 0–4] |
+| Arquitectura de información | Encontrabilidad y orientación dentro del recorrido. | Retrocesos, elección de navegación, filtros y elementos no encontrados. | [COMPLETAR: hallazgo, participante/tarea y severidad 0–4] |
+| Diseño inclusivo | Legibilidad, contraste, foco visible, teclado y orden de lectura. | Dispositivo, método de entrada, captura y barrera concreta. | [COMPLETAR: hallazgo, participante/tarea y severidad 0–4] |
+| Diseño inclusivo | Alternativas a audio/color y comprensión de consentimiento y eliminación. | Interpretación, recurso alternativo disponible y dificultad observada. | [COMPLETAR: hallazgo, participante/tarea y severidad 0–4] |
 
 Cada hallazgo tendrá ID, participante/tarea, heurística, evidencia, frecuencia, severidad 0–4, recomendación, responsable y estado. La severidad 0 indica ausencia de problema; 1 cosmético; 2 menor; 3 mayor; 4 impide una tarea esencial. Se debe justificar la severidad por impacto, frecuencia y recuperación. No se asigna una nota ni se afirma accesibilidad certificada a partir de la existencia de mock-ups.
 
-El análisis final agrupará problemas por segmento y dispositivo, priorizará los bloqueos, enlazará cada decisión con una historia y conservará las versiones anterior y corregida. El resultado de esta sección se obtendrá en el Sprint 2, junto con las entrevistas.
+El análisis final agrupará problemas por segmento y dispositivo, priorizará los bloqueos, enlazará cada decisión con una historia y conservará las versiones anterior y corregida. 
 
 ## 7.4. Video About-the-Product
 

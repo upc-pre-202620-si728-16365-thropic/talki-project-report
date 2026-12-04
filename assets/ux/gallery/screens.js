@@ -39,10 +39,10 @@ window.TALKI_MOCKUPS = [
     "id": "A02",
     "title": "Acceso",
     "category": "app",
-    "description": "La captura web concentra la atención en el acceso a Talki. En la propuesta móvil, el botón principal se diferencia de los enlaces de recuperación y registro mediante su color y posición.",
+    "description": "La propuesta web concentra la atención en el acceso a Talki con un formulario centrado y un mensaje de bienvenida. En la versión móvil, el botón principal se diferencia de los enlaces de recuperación y registro mediante su color y posición.",
     "images": [
       {
-        "src": "assets/reused-202601/frontend/01-login.png",
+        "src": "assets/ux/mockups/web-login.png",
         "alt": "Mock-up de acceso: web",
         "device": "web"
       },
@@ -96,7 +96,7 @@ window.TALKI_MOCKUPS = [
     "description": "La vista web muestra métricas, rachas y estado de servicios mediante bloques diferenciados. La adaptación móvil destaca la siguiente práctica y las sesiones recientes, conservando una lectura de resumen a detalle.",
     "images": [
       {
-        "src": "assets/reused-202601/frontend/02-dashboard.png",
+        "src": "assets/ux/mockups/web-dashboard.png",
         "alt": "Mock-up de inicio: web",
         "device": "web"
       },
@@ -111,10 +111,10 @@ window.TALKI_MOCKUPS = [
     "id": "S01",
     "title": "Configuración y material",
     "category": "app",
-    "description": "La captura de Coach presenta los modos y las opciones de preparación del ensayo. La propuesta móvil distingue las selecciones y el material contextual mediante bloques de formulario, con una acción principal para continuar.",
+    "description": "La propuesta web presenta los cuatro modos de práctica, el título, la meta, la duración y el material de contexto en un solo formulario por pasos. La versión móvil distingue las selecciones y el material contextual mediante bloques de formulario, con una acción principal para continuar.",
     "images": [
       {
-        "src": "assets/reused-202601/frontend/03-coach.png",
+        "src": "assets/ux/mockups/web-setup.png",
         "alt": "Mock-up de configuración y material: web",
         "device": "web"
       },
@@ -150,7 +150,7 @@ window.TALKI_MOCKUPS = [
     "description": "La vista web presenta la grabación y la transcripción de la sesión. En móvil, el cronómetro y las señales mantienen una jerarquía visible, y los controles distinguen pausa, reanudación y finalización.",
     "images": [
       {
-        "src": "assets/reused-202601/frontend/08-session-recording.png",
+        "src": "assets/ux/mockups/web-live.png",
         "alt": "Mock-up de práctica en vivo: web",
         "device": "web"
       },
@@ -186,7 +186,7 @@ window.TALKI_MOCKUPS = [
     "description": "La puntuación resume el desempeño y las dimensiones permiten consultar sus componentes. Los bloques de recomendaciones separan la observación de la acción sugerida; la adaptación móvil conserva ese orden antes de mostrar la evidencia.",
     "images": [
       {
-        "src": "assets/reused-202601/frontend/09-session-ai-feedback.png",
+        "src": "assets/ux/mockups/web-report.png",
         "alt": "Mock-up de reporte y evidencia: web",
         "device": "web"
       },
@@ -204,7 +204,7 @@ window.TALKI_MOCKUPS = [
     "description": "Las sesiones se presentan mediante filas con título, datos de la práctica y acceso al reporte. En móvil, la separación entre filas y los controles de búsqueda ayudan a localizar una sesión sin perder la referencia de sus resultados.",
     "images": [
       {
-        "src": "assets/reused-202601/frontend/04-sessions.png",
+        "src": "assets/ux/mockups/web-history.png",
         "alt": "Mock-up de historial y búsqueda: web",
         "device": "web"
       },
@@ -302,19 +302,6 @@ window.TALKI_MOCKUPS = [
         "src": "assets/ux/mockups/mobile-preferences.png",
         "alt": "Mock-up de preferencias de contacto: móvil",
         "device": "mobile"
-      }
-    ]
-  },
-  {
-    "id": "R02",
-    "title": "Detalle del feedback de Coach",
-    "category": "app",
-    "description": "El feedback de Coach presenta el resumen del ensayo, las muletillas detectadas y las observaciones sobre ritmo y fluidez.",
-    "images": [
-      {
-        "src": "assets/reused-202601/frontend/07-coach-ai-feedback.png",
-        "alt": "Feedback de Coach de Talki con resumen y observaciones",
-        "device": "web"
       }
     ]
   },
