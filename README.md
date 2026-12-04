@@ -5782,23 +5782,25 @@ Las sesiones se aplican sobre la versión publicada (7.2.1.7). Cada fila se comp
 
 | Registro | Segmento | Nombre, edad, distrito y fecha | Dispositivo / versión | Stream, inicio y duración | Resumen y tareas |
 | --- | --- | --- | --- | --- | --- |
-| VAL-01 | Ciclos 6 a 10 (décimo ciclo) | [COMPLETAR: nombre autorizado], [COMPLETAR: edad] años, [COMPLETAR: distrito], [COMPLETAR: dd/mm/2026] | [COMPLETAR: laptop o celular, navegador] · talki-tb2.vercel.app | [COMPLETAR: enlace de Stream], [COMPLETAR: mm:ss], [COMPLETAR: duración] | [COMPLETAR: tareas completadas sin ayuda y dificultad principal] |
+| VAL-01 | Ciclos 6 a 10 (décimo ciclo) | Isabel Rodríguez, 26 años, Miraflores, 04/12/2026 | Computadora con navegador web, pantalla compartida por videollamada · talki-tb2.vercel.app | [COMPLETAR: enlace de Stream], 00:00, 4:59 (edición de una sesión de 13:02) | V01, V03, V04 y V05 sin ayuda; V02 con ayuda porque el ingreso falló por las mayúsculas del correo; V06 no disponible en la aplicación. La página le pareció «muy dinámica» y fácil de navegar. Confiaría en el feedback para practicar cuando no tenga con quién. |
 | VAL-02 | Ciclos 1 a 5 (quinto ciclo, Ingeniería de Software, UPN) | Renzo Sebastián Uribe Livia, 20 años, Los Olivos, 04/12/2026 | Computadora con navegador web, pantalla compartida por Meet · talki-tb2.vercel.app | [COMPLETAR: enlace de Stream], 00:00, 4:59 (edición de una sesión de 13:46) | V01, V03 y V04 sin ayuda; V02 y V05 con indicaciones del entrevistador; V06 no disponible en la aplicación, describió cómo la esperaba. Facilidad de uso 4/5. Dificultad principal: no sabía qué hacía cada módulo. La sesión quedó en «Procesando» aunque el reporte ya estaba listo. |
 
 **VAL-01: detalle de la sesión**
 
+Los tiempos entre paréntesis corresponden a la grabación completa; el intervalo de la cita corresponde al video editado publicado en Stream.
+
 | Tarea | Resultado (sin ayuda / con ayuda / no completada) | Tiempo | Observación |
 | --- | --- | --- | --- |
-| V01 Propuesta | [COMPLETAR] | [COMPLETAR: mm:ss] | [COMPLETAR: qué entendió de la landing] |
-| V02 Preparación | [COMPLETAR] | [COMPLETAR: mm:ss] | [COMPLETAR: errores, permisos y consentimiento] |
-| V03 Práctica | [COMPLETAR] | [COMPLETAR: mm:ss] | [COMPLETAR: estado de la práctica y cierre] |
-| V04 Feedback | [COMPLETAR] | [COMPLETAR: mm:ss] | [COMPLETAR: cómo interpretó el puntaje y qué mejoraría] |
-| V05 Continuidad | [COMPLETAR] | [COMPLETAR: mm:ss] | [COMPLETAR: historial y progreso] |
-| V06 Privacidad | [COMPLETAR] | [COMPLETAR: mm:ss] | [COMPLETAR: exportación y eliminación] |
+| V01 Propuesta | Sin ayuda | 00:58 (01:49–02:47) | Entendió que sirve para ensayar y criticar lo que uno dice; lo imaginó como un quiz que se repite y supuso que habría un chat de apoyo. |
+| V02 Preparación | Con ayuda | 03:02 (03:07–06:09) | El entrevistador le indicó «Ya tengo cuenta». El ingreso con la cuenta entregada falló porque el correo se escribió con otras mayúsculas; entró al corregirlo. Después creó la sesión «Sustentación de Tesis» sin ayuda. |
+| V03 Práctica | Sin ayuda | 01:20 (06:31–07:51) | Grabó sin cámara porque la estaba usando la videollamada. El primer reporte no recogió todo lo dicho por el ruido de fondo; repitió la práctica y el segundo sí lo hizo. La sesión siguió en «Procesando» en la lista. |
+| V04 Feedback | Sin ayuda | 01:38 (07:51–09:29) | Valoró la transcripción para ver las palabras que repite y los conectores que podría mejorar; preguntó si podría volver a escuchar su grabación. |
+| V05 Continuidad | Sin ayuda | 00:47 (09:53–10:40) | Encontró el resumen de sus sesiones y el promedio acumulado; el diseño le pareció claro. |
+| V06 Privacidad | No completada (función no disponible) | 00:22 (09:31–09:53) | Para ver sus datos o cerrar la cuenta se dirigió a «Cerrar sesión»; la aplicación no ofrece exportación ni eliminación. |
 
-**Cita del participante (con permiso):** «[COMPLETAR: cita textual tomada de la grabación]» ([COMPLETAR: intervalo mm:ss–mm:ss]).
+**Cita del participante (con permiso):** «Me pareció una buena idea, una buena manera de poder saber lo que uno está diciendo, tenerlo de una manera concreta, material, y poder leerlo» (04:26–04:42 del video editado).
 
-**Síntesis:** [COMPLETAR: qué confirmó la sesión, qué fue confuso y qué cambio se propone].
+**Síntesis:** la propuesta se reconoció como una herramienta para ensayar, el feedback se interpretó sin ayuda y la participante confiaría en él para practicar sola, porque la transcripción le permite notar ideas olvidadas y palabras repetidas. Los problemas fueron el ingreso, que dependía de las mayúsculas del correo, el ruido de fondo que obligó a repetir la práctica y la sesión que quedó en «Procesando». El ingreso sin distinguir mayúsculas y el cierre de la sesión al recibir el puntaje se corrigieron el 04/12/2026; se propone además permitir volver a escuchar la grabación y ubicar la exportación y eliminación de datos en el perfil.
 
 **VAL-02: detalle de la sesión**
 
